@@ -83,13 +83,13 @@ window.SITE_DATA = {
     {
       id: "dafeijing",
       title: "大肥鲸 · 桌面陪伴与工作台",
-      summary: "Windows 11 桌宠：互动喂饭、AI 项目会话、文件收纳与本地待办月历，把提醒留给大肥鲸。",
+      summary: "Windows 11 桌宠与新版 AI 工作台：项目会话、文件附件与简洁链接、本地待办及早报自动接收。",
       type: "程序",
       year: "2026",
       hue: 200,
       icon: "app",
       image: "assets/img/dafeijing/logo.svg",
-      tags: ["Windows 11", "便携版 0.6.2"],
+      tags: ["Windows 11", "便携版 0.6.9"],
       link: "dafeijing.html",
       linkLabel: "了解与下载",
       featured: true

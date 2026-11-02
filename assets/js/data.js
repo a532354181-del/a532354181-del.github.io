@@ -88,7 +88,7 @@ window.SITE_DATA = {
       year: "2026",
       hue: 200,
       icon: "app",
-      image: "assets/img/dafeijing/logo.svg",
+      image: "assets/img/dafeijing/logo.svg?v=icon20261102",
       tags: ["Windows 11", "便携版 0.6.9"],
       link: "dafeijing.html",
       linkLabel: "了解与下载",

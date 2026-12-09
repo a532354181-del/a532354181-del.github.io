@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>上海数学题库 · 小佑</title>
-  <meta name="description" content="上海小学、初中与高中数学资料索引与真题练习。按学段、年份、知识点检索，查看原题出处、答案解析，收藏错题并打印练习。" />
+  <meta name="description" content="小学、初中、高中数学分学段题库。上海真题与公开资料、原创专项练习分别标注，按年级、知识点、难度筛选，含答案解析、收藏错题与分页题单。" />
   <meta name="theme-color" content="#05070c" />
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/style.css?v=dafeijing069" />
-  <link rel="stylesheet" href="assets/css/math.css?v=20261209-expand2" />
+  <link rel="stylesheet" href="assets/css/math.css?v=20261209-scale3" />
 </head>
 <body data-page="math">
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -49,7 +49,7 @@
       <header class="math-heading">
         <div>
           <h1>上海数学题库</h1>
-          <p>查找题目，回到原卷，把需要再练的题留下来。</p>
+          <p>真题有出处，原创有标注，把需要再练的题留下来。</p>
         </div>
         <p class="math-collection" id="math-collection">正在读取题库…</p>
       </header>
@@ -57,7 +57,7 @@
       <noscript><div class="math-notice">请启用 JavaScript 以浏览、筛选和收藏题目。题库数据随本站提供，无需登录。</div></noscript>
       <div class="math-view-tabs" role="tablist" aria-label="题库视图">
         <button id="tab-questions" type="button" role="tab" aria-selected="true" aria-controls="panel-questions" data-view="questions">题目练习 <span id="question-total">0</span></button>
-        <button id="tab-papers" type="button" role="tab" aria-selected="false" aria-controls="panel-papers" tabindex="-1" data-view="papers">试卷与来源 <span id="paper-total">0</span></button>
+        <button id="tab-papers" type="button" role="tab" aria-selected="false" aria-controls="panel-papers" tabindex="-1" data-view="papers">资料与专题 <span id="paper-total">0</span></button>
       </div>
 
       <div class="math-workspace">
@@ -73,11 +73,13 @@
                 <button type="button" data-stage="高中" aria-pressed="false">高中 <span>0</span></button>
               </div>
             </fieldset>
+            <label class="math-field" for="math-origin"><span>题目来源</span><select id="math-origin" name="origin"><option value="">全部来源</option><option value="sourced">真题与公开资料</option><option value="original">原创专项练习</option></select></label>
             <label class="math-field" for="math-search"><span>关键词</span><input id="math-search" name="q" type="search" placeholder="题目、知识点或试卷名称" maxlength="120" autocomplete="off" /></label>
             <label class="math-field" for="math-year"><span>年份</span><select id="math-year" name="year"><option value="">全部年份</option></select></label>
             <label class="math-field" for="math-category"><span>资料类别</span><select id="math-category" name="category"><option value="">全部类别</option></select></label>
             <div id="math-question-filters">
-              <label class="math-field" for="math-grade"><span>原卷年级</span><select id="math-grade" name="grade"><option value="">全部年级</option></select></label>
+              <label class="math-field" for="math-grade"><span>年级</span><select id="math-grade" name="grade"><option value="">全部年级</option></select></label>
+              <label class="math-field" for="math-difficulty"><span>练习难度</span><select id="math-difficulty" name="difficulty"><option value="">全部难度</option></select></label>
               <label class="math-field" for="math-topic"><span>知识点</span><select id="math-topic" name="topic"><option value="">全部知识点</option></select></label>
               <label class="math-field" for="math-type"><span>题型</span><select id="math-type" name="type"><option value="">全部题型</option></select></label>
               <fieldset class="math-personal-field">
@@ -95,17 +97,25 @@
           <div class="math-results-top">
             <div><h2 id="math-results-heading">题目练习</h2><p id="math-result-count" role="status" aria-live="polite" aria-atomic="true">正在读取数据…</p></div>
             <div class="math-print-controls" id="math-print-controls">
+              <label class="math-print-range-label" for="math-print-range">打印范围<select id="math-print-range"><option value="page">当前页</option><option value="all">全部筛选结果</option></select></label>
               <label class="math-check"><input id="math-print-answers" type="checkbox" /><span>打印含答案</span></label>
-              <button type="button" class="math-print-button" id="math-print" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7zM17 11h.01"/></svg>打印筛选题目</button>
+              <button type="button" class="math-print-button" id="math-print" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7zM17 11h.01"/></svg>打印题单</button>
             </div>
           </div>
           <div id="math-active-paper" class="math-active-paper" hidden></div>
-          <div class="math-scope-note" id="math-scope-note">题目与来源数量分别统计；资料索引不代表已完整录入整张试卷。</div>
+          <p id="math-print-hint" class="math-storage-notice" role="status" hidden>一次最多打印 200 题，请缩小筛选范围，或选择“当前页”。</p>
+          <div class="math-scope-note" id="math-scope-note">原创专项题与真题资料分别标注，资料目录不计入题量。<a href="math-quality.html">查看逐题检查说明与覆盖范围</a>。</div>
           <section id="panel-questions" role="tabpanel" aria-labelledby="tab-questions" tabindex="0">
             <div id="math-question-list"></div>
+            <nav id="math-pagination" class="math-pagination" aria-label="题目分页" hidden>
+              <button id="math-page-prev" type="button" data-page-step="-1">上一页</button>
+              <span id="math-page-status" role="status" aria-live="polite"></span>
+              <button id="math-page-next" type="button" data-page-step="1">下一页</button>
+              <form id="math-page-jump"><label for="math-page-input">页码</label><input id="math-page-input" type="number" min="1" max="1" value="1" inputmode="numeric" required /><button type="submit">跳转</button></form>
+            </nav>
           </section>
           <section id="panel-papers" role="tabpanel" aria-labelledby="tab-papers" tabindex="0" hidden>
-            <p class="math-source-intro">可按类别查找中高考、校本练习、初联、自招及练习册参考。每份资料注明出处；“神秘考”线索与回忆版保留来源说明，只有题面完整且已验算的题目才录入练习区。</p>
+            <p class="math-source-intro">可查找中高考、校本练习、初联、自招、练习册参考，以及本站原创专题。网传身份、回忆版与原创题分开标明；只录入题面完整且通过检查的题目。</p>
             <div id="math-paper-list"></div>
           </section>
           <div id="math-empty" class="math-empty" hidden></div>
@@ -115,11 +125,11 @@
     <div class="math-print-area" id="math-print-area" aria-hidden="true"></div>
   </main>
   <footer class="site-footer math-footer">
-    <div class="wrap"><div class="footer-bottom"><span>© <span data-year>2026</span> <span data-bind="brand">小佑</span></span><span>题目以原卷为准 · 保留出处，便于核对</span><a href="about.html#contact">反馈题目问题</a></div></div>
+    <div class="wrap"><div class="footer-bottom"><span>© <span data-year>2026</span> <span data-bind="brand">小佑</span></span><span>保留来源与检查记录 · 原创题明确标注</span><a href="about.html#contact">反馈题目问题</a></div></div>
   </footer>
   <script src="assets/js/data.js?v=icon20261102"></script>
   <script src="assets/js/main.js?v=dafeijing069"></script>
-  <script src="assets/js/math-data.js?v=20261209-expand2"></script>
-  <script src="assets/js/math.js?v=20261209-expand2"></script>
+  <script src="assets/js/math-data.js?v=20261209-scale3"></script>
+  <script src="assets/js/math.js?v=20261209-scale3"></script>
 </body>
 </html>

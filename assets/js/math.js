@@ -59,6 +59,7 @@
         stage: STAGES.indexOf(params.get("stage")) >= 0 ? params.get("stage") : "",
         q: (params.get("q") || "").slice(0, 120), year: params.get("year") || "",
         topic: params.get("topic") || "", type: params.get("type") || "",
+        grade: params.get("grade") || "", category: params.get("category") || "",
         favorite: params.get("favorite") === "1", mistake: params.get("mistake") === "1",
         paper: paperMap.has(params.get("paper")) ? params.get("paper") : ""
       };
@@ -66,9 +67,9 @@
 
     function syncUrl() {
       var url = new URL(window.location.href);
-      ["view", "stage", "q", "year", "topic", "type", "favorite", "mistake", "paper"].forEach(function (key) { url.searchParams.delete(key); });
+      ["view", "stage", "q", "year", "topic", "type", "grade", "category", "favorite", "mistake", "paper"].forEach(function (key) { url.searchParams.delete(key); });
       if (state.view === "papers") url.searchParams.set("view", "papers");
-      ["stage", "q", "year", "topic", "type", "paper"].forEach(function (key) { if (state[key]) url.searchParams.set(key, state[key]); });
+      ["stage", "q", "year", "topic", "type", "grade", "category", "paper"].forEach(function (key) { if (state[key]) url.searchParams.set(key, state[key]); });
       if (state.favorite) url.searchParams.set("favorite", "1");
       if (state.mistake) url.searchParams.set("mistake", "1");
       try { window.history.replaceState(null, "", url.href); } catch (error) { /* Browsing from a local file may restrict history. */ }
@@ -111,7 +112,11 @@
 
     function updateFilterChoices() {
       var stageQuestions = questions.filter(function (q) { return !state.stage || q.stage === state.stage; });
+      var stagePapers = papers.filter(function (p) { return !state.stage || p.stage === state.stage; });
       var base = state.view === "questions" ? stageQuestions : papers.filter(function (p) { return !state.stage || p.stage === state.stage; });
+      optionList("#math-category", unique(stagePapers.map(function (p) { return p.examType; }).filter(Boolean)), "全部类别", "category");
+      var gradeOrder = ["一年级", "二年级", "三年级", "四年级", "五年级", "六年级", "小升初", "七年级", "八年级", "九年级", "初升高", "高一", "高二", "高三"];
+      optionList("#math-grade", unique(stageQuestions.map(function (q) { return q.grade; }).filter(Boolean)).sort(function (a, b) { return gradeOrder.indexOf(a) - gradeOrder.indexOf(b); }), "全部年级", "grade");
       optionList("#math-year", unique(base.map(function (item) { return item.year === null ? "" : String(item.year); }).filter(Boolean)).sort(function (a, b) { return Number(b) - Number(a); }), "全部年份", "year");
       optionList("#math-topic", unique(stageQuestions.reduce(function (all, q) { return all.concat(q.topics); }, [])).sort(function (a, b) { return a.localeCompare(b, "zh-CN"); }), "全部知识点", "topic");
       optionList("#math-type", unique(stageQuestions.map(function (q) { return q.type; }).filter(Boolean)), "全部题型", "type");
@@ -126,13 +131,13 @@
 
     function questionMatches(q) {
       var paper = paperMap.get(q.paperId);
-      var haystack = [q.stem, q.type, q.stage, q.grade, q.topics.join(" "), paper && paper.title, paper && paper.district].join(" ").toLocaleLowerCase();
-      return (!state.stage || q.stage === state.stage) && (!state.year || String(q.year) === state.year) && (!state.topic || q.topics.indexOf(state.topic) >= 0) && (!state.type || q.type === state.type) && (!state.paper || q.paperId === state.paper) && (!state.favorite || records.favorites.has(q.id)) && (!state.mistake || records.mistakes.has(q.id)) && (!state.q.trim() || haystack.includes(state.q.trim().toLocaleLowerCase()));
+      var haystack = [q.stem, q.type, q.stage, q.grade, q.topics.join(" "), paper && paper.title, paper && paper.district, paper && paper.examType].join(" ").toLocaleLowerCase();
+      return (!state.stage || q.stage === state.stage) && (!state.grade || q.grade === state.grade) && (!state.category || (paper && paper.examType === state.category)) && (!state.year || String(q.year) === state.year) && (!state.topic || q.topics.indexOf(state.topic) >= 0) && (!state.type || q.type === state.type) && (!state.paper || q.paperId === state.paper) && (!state.favorite || records.favorites.has(q.id)) && (!state.mistake || records.mistakes.has(q.id)) && (!state.q.trim() || haystack.includes(state.q.trim().toLocaleLowerCase()));
     }
 
     function paperMatches(p) {
       var haystack = [p.title, p.stage, p.district, p.publisher, p.examType, p.kind, p.note].join(" ").toLocaleLowerCase();
-      return (!state.stage || p.stage === state.stage) && (!state.year || String(p.year) === state.year) && (!state.q.trim() || haystack.includes(state.q.trim().toLocaleLowerCase()));
+      return (!state.stage || p.stage === state.stage) && (!state.category || p.examType === state.category) && (!state.year || String(p.year) === state.year) && (!state.q.trim() || haystack.includes(state.q.trim().toLocaleLowerCase()));
     }
 
     function markButton(q, kind) {
@@ -152,13 +157,14 @@
     }
 
     function questionHtml(q) {
-      var meta = [q.stage, q.grade, q.year, q.type].filter(Boolean);
+      var sourcePaper = paperMap.get(q.paperId);
+      var meta = [q.stage, q.grade, q.year, q.type, sourcePaper && sourcePaper.examType, sourcePaper && sourcePaper.kind].filter(Boolean);
       return '<article class="math-question"><div class="math-question-top"><div><div class="math-question-meta">' + meta.map(function (v) { return '<span>' + esc(v) + '</span>'; }).join("") + (q.verified ? '<span class="math-verified">已核对</span>' : '<span>待核对</span>') + '</div><h3 class="math-question-number">原卷' + esc(originalNumber(q)) + '</h3></div><div class="math-question-actions">' + markButton(q, "favorites") + markButton(q, "mistakes") + '</div></div><div class="math-question-content"><p class="math-stem">' + esc(q.stem) + '</p>' + optionsHtml(q) + (q.topics.length ? '<div class="math-topics">' + q.topics.map(function (topic) { return '<span class="math-topic">' + esc(topic) + '</span>'; }).join("") + '</div>' : "") + sourceHtml(q) + '</div><details class="math-solution" data-solution="' + esc(q.id) + '"><summary>查看答案与解析</summary><div class="math-solution-body"><p class="math-solution-label">答案</p><p class="math-answer-value">' + esc(q.answer || "答案暂未整理，请核对原始资料。") + '</p><p class="math-solution-label">解析</p><div class="math-analysis">' + analysisHtml(q) + '</div></div></details></article>';
     }
 
     function paperHtml(p) {
       var count = paperCounts.get(p.id) || 0;
-      return '<article class="math-paper"><div class="math-paper-year">' + (p.year ? esc(p.year) : '<small>未标年份</small>') + '<small>' + esc(p.stage) + '</small></div><div><h3>' + esc(p.title) + '</h3><div class="math-paper-meta"><span class="math-paper-kind">' + esc(p.kind || "资料") + '</span>' + [p.examType, p.district, p.publisher, p.publishedAt && "发布于 " + p.publishedAt].filter(Boolean).map(function (v) { return '<span>' + esc(v) + '</span>'; }).join("") + '</div>' + (p.note ? '<p class="math-paper-note">' + esc(p.note) + '</p>' : "") + '<div class="math-paper-actions">' + (p.url ? '<a class="math-paper-link" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">查看原始资料</a>' : '<span class="math-paper-unentered">原始链接待补充</span>') + (count ? '<button type="button" class="math-paper-question-link" data-open-paper="' + esc(p.id) + '">练习已录入的 ' + count + ' 道题</button>' : '<span class="math-paper-unentered">已收录来源，题目尚未录入</span>') + '</div></div></article>';
+      return '<article class="math-paper"><div class="math-paper-year">' + (p.year ? esc(p.year) : '<small>未标年份</small>') + '<small>' + esc(p.stage) + '</small></div><div><h3>' + esc(p.title) + '</h3><div class="math-paper-meta"><span class="math-paper-kind">' + esc(p.kind || "资料") + '</span>' + [p.examType, p.district, p.publisher, p.publishedAt && "发布于 " + p.publishedAt].filter(Boolean).map(function (v) { return '<span>' + esc(v) + '</span>'; }).join("") + '</div>' + (p.note ? '<p class="math-paper-note">' + esc(p.note) + '</p>' : "") + '<div class="math-paper-actions">' + (p.url ? '<a class="math-paper-link" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">查看原始资料</a>' : '<span class="math-paper-unentered">原始链接待补充</span>') + (count ? '<button type="button" class="math-paper-question-link" data-open-paper="' + esc(p.id) + '">练习已录入的 ' + count + ' 道题</button>' : '<span class="math-paper-unentered">仅资料参考 · 未计入题数</span>') + '</div></div></article>';
     }
 
     function renderEmpty(count) {
@@ -169,11 +175,11 @@
         box.innerHTML = '<h3>题库数据未能载入</h3><p>请刷新页面重试。若仍然无法载入，请通过页面底部的联系方式反馈。</p><button type="button" data-reload>重新载入</button>';
         return;
       }
-      var stageCount = questions.filter(function (q) { return !state.stage || q.stage === state.stage; }).length;
-      var stagePaperCount = papers.filter(function (p) { return !state.stage || p.stage === state.stage; }).length;
+      var stageCount = questions.filter(function (q) { var p = paperMap.get(q.paperId); return (!state.stage || q.stage === state.stage) && (!state.category || (p && p.examType === state.category)); }).length;
+      var stagePaperCount = papers.filter(function (p) { return (!state.stage || p.stage === state.stage) && (!state.category || p.examType === state.category); }).length;
       var noStageQuestions = state.view === "questions" && !stageCount;
-      var title = noStageQuestions ? (state.stage || "当前") + "题目尚未录入" : "没有符合条件的" + (state.view === "papers" ? "资料" : "题目");
-      var explanation = noStageQuestions ? (stagePaperCount ? "这个学段已收录 " + stagePaperCount + " 份资料来源，你可以先查看原始资料。题目会在核对后逐步整理。" : "这个学段的题目和资料仍在整理中。可以切换到其他学段查看现有内容。") : (state.favorite && state.mistake && state.view === "questions" ? "同时勾选时，只显示既已收藏又已标记为错题的题目。试试取消其中一个条件。" : "试试减少筛选条件，或换一个关键词。当前没有匹配内容。");
+      var title = noStageQuestions ? (state.category || state.stage || "当前") + "：暂无已录入题目" : "没有符合条件的" + (state.view === "papers" ? "资料" : "题目");
+      var explanation = noStageQuestions ? (stagePaperCount ? "当前范围已收录 " + stagePaperCount + " 份参考资料。请查看来源页中的访问条件与核验说明，资料条目不计为练习题。" : "当前范围的题目和资料仍在整理中，可以查看其他类别。") : (state.favorite && state.mistake && state.view === "questions" ? "同时勾选时，只显示既已收藏又已标记为错题的题目。试试取消其中一个条件。" : "试试减少筛选条件，或换一个关键词。当前没有匹配内容。");
       box.innerHTML = '<h3>' + esc(title) + '</h3><p>' + esc(explanation) + '</p><button type="button" data-clear>清除筛选</button>' + (state.view === "questions" ? '<button type="button" data-show-sources>查看试卷与来源</button>' : "");
     }
 
@@ -214,7 +220,7 @@
     }
 
     function clearFilters() {
-      state = { view: state.view, stage: "", q: "", year: "", topic: "", type: "", favorite: false, mistake: false, paper: "" };
+      state = { view: state.view, stage: "", q: "", year: "", topic: "", type: "", grade: "", category: "", favorite: false, mistake: false, paper: "" };
       syncControls();
       render();
     }
@@ -229,7 +235,7 @@
     function renderPrint() {
       visibleQuestions = questions.filter(questionMatches);
       var includeAnswers = $("#math-print-answers").checked;
-      var filters = [state.stage || "全部学段", state.year && state.year + " 年", state.topic, state.type, state.q && "关键词：" + state.q, state.favorite && "已收藏", state.mistake && "错题", state.paper && paperMap.get(state.paper).title].filter(Boolean);
+      var filters = [state.stage || "全部学段", state.grade, state.category, state.year && state.year + " 年", state.topic, state.type, state.q && "关键词：" + state.q, state.favorite && "已收藏", state.mistake && "错题", state.paper && paperMap.get(state.paper).title].filter(Boolean);
       $("#math-print-area").innerHTML = '<h1>上海数学练习</h1><p class="math-print-meta">' + esc(filters.join(" / ")) + '<br>共 ' + visibleQuestions.length + ' 道题' + (includeAnswers ? ' · 含答案与解析' : ' · 不含答案') + '</p>' + visibleQuestions.map(function (q, index) {
         var p = paperMap.get(q.paperId);
         return '<article class="math-print-question"><h2>' + (index + 1) + '. ' + esc([q.stage, q.year, q.type].filter(Boolean).join(" / ")) + '</h2><p class="math-stem">' + esc(q.stem) + '</p>' + optionsHtml(q) + '<p class="math-print-source">出处：' + esc(p ? p.title : "尚未登记") + '，原卷' + esc(originalNumber(q)) + (p && p.url ? '<br>' + esc(p.url) : "") + '</p>' + (includeAnswers ? '<div class="math-print-solution"><h3>答案</h3><p class="math-answer-value">' + esc(q.answer || "暂未整理") + '</p><h3>解析</h3><div class="math-analysis">' + analysisHtml(q) + '</div></div>' : '<div class="math-print-space"></div>') + '</article>';
@@ -239,7 +245,7 @@
     $("#math-collection").innerHTML = '<strong>' + questions.length + ' 道题目</strong>　' + papers.length + ' 份资料来源<br> ' + (loaded && text(raw.updatedAt) ? '最近整理 ' + esc(raw.updatedAt) : '数据尚未载入');
     $("#math-filters").addEventListener("submit", function (event) { event.preventDefault(); clearTimeout(searchTimer); state.q = $("#math-search").value; render(); });
     $("#math-search").addEventListener("input", function () { state.q = this.value; clearTimeout(searchTimer); searchTimer = setTimeout(render, 160); });
-    ["year", "topic", "type"].forEach(function (key) { $("#math-" + key).addEventListener("change", function () { state[key] = this.value; render(); }); });
+    ["year", "topic", "type", "grade", "category"].forEach(function (key) { $("#math-" + key).addEventListener("change", function () { state[key] = this.value; render(); }); });
     ["favorite", "mistake"].forEach(function (key) { $("#math-" + key).addEventListener("change", function () { state[key] = this.checked; render(); }); });
     $("#math-reset").addEventListener("click", clearFilters);
     $("#math-stages").addEventListener("click", function (event) {
@@ -272,7 +278,7 @@
       if (button.hasAttribute("data-open-paper")) {
         var p = paperMap.get(button.dataset.openPaper);
         if (!p) return;
-        state = { view: "questions", stage: p.stage, q: "", year: "", topic: "", type: "", favorite: false, mistake: false, paper: p.id };
+        state = { view: "questions", stage: p.stage, q: "", year: "", topic: "", type: "", grade: "", category: "", favorite: false, mistake: false, paper: p.id };
         syncControls(); render(); $("#tab-questions").focus();
       }
       if (button.hasAttribute("data-clear")) { clearFilters(); $("#math-search").focus(); }

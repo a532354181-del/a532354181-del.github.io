@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#05070c" />
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/style.css?v=dafeijing069" />
-  <link rel="stylesheet" href="assets/css/math.css?v=20261209" />
+  <link rel="stylesheet" href="assets/css/math.css?v=20261209-expand2" />
 </head>
 <body data-page="math">
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -75,7 +75,9 @@
             </fieldset>
             <label class="math-field" for="math-search"><span>关键词</span><input id="math-search" name="q" type="search" placeholder="题目、知识点或试卷名称" maxlength="120" autocomplete="off" /></label>
             <label class="math-field" for="math-year"><span>年份</span><select id="math-year" name="year"><option value="">全部年份</option></select></label>
+            <label class="math-field" for="math-category"><span>资料类别</span><select id="math-category" name="category"><option value="">全部类别</option></select></label>
             <div id="math-question-filters">
+              <label class="math-field" for="math-grade"><span>原卷年级</span><select id="math-grade" name="grade"><option value="">全部年级</option></select></label>
               <label class="math-field" for="math-topic"><span>知识点</span><select id="math-topic" name="topic"><option value="">全部知识点</option></select></label>
               <label class="math-field" for="math-type"><span>题型</span><select id="math-type" name="type"><option value="">全部题型</option></select></label>
               <fieldset class="math-personal-field">
@@ -103,7 +105,7 @@
             <div id="math-question-list"></div>
           </section>
           <section id="panel-papers" role="tabpanel" aria-labelledby="tab-papers" tabindex="0" hidden>
-            <p class="math-source-intro">每份资料保留发布机构与原始链接。小学资料以教学、测评资料为主；中考、高考真题按原卷来源整理。</p>
+            <p class="math-source-intro">可按类别查找中高考、校本练习、初联、自招及练习册参考。每份资料注明出处；“神秘考”线索与回忆版保留来源说明，只有题面完整且已验算的题目才录入练习区。</p>
             <div id="math-paper-list"></div>
           </section>
           <div id="math-empty" class="math-empty" hidden></div>
@@ -117,7 +119,7 @@
   </footer>
   <script src="assets/js/data.js?v=icon20261102"></script>
   <script src="assets/js/main.js?v=dafeijing069"></script>
-  <script src="assets/js/math-data.js?v=20261209"></script>
-  <script src="assets/js/math.js?v=20261209"></script>
+  <script src="assets/js/math-data.js?v=20261209-expand2"></script>
+  <script src="assets/js/math.js?v=20261209-expand2"></script>
 </body>
 </html>

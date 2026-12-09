@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>上海数学题库 · 小佑</title>
+  <meta name="description" content="上海小学、初中与高中数学资料索引与真题练习。按学段、年份、知识点检索，查看原题出处、答案解析，收藏错题并打印练习。" />
+  <meta name="theme-color" content="#05070c" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/style.css?v=dafeijing069" />
+  <link rel="stylesheet" href="assets/css/math.css?v=20261209" />
+</head>
+<body data-page="math">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="bg-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="小佑 首页">
+        <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 21 7.6v8.8L12 21.5 3 16.4V7.6L12 2.5Z"/><path d="m8.2 12.2 2.6 2.6 5-5.4"/></svg></span>
+        <span data-bind="brand">小佑</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="intro.html" data-nav="intro">介绍</a>
+        <a href="works.html" data-nav="works">作品</a>
+        <a href="math.html" data-nav="math" aria-current="page">数学题库</a>
+        <a href="skills.html" data-nav="skills">Skills</a>
+        <a href="voice.html" data-nav="voice">配音</a>
+        <a href="about.html" data-nav="about">关于</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn-ghost btn-sm" href="about.html#contact">联系我</a>
+        <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html" data-nav="home">首页</a>
+    <a href="intro.html" data-nav="intro">介绍</a>
+    <a href="works.html" data-nav="works">作品</a>
+    <a href="math.html" data-nav="math" aria-current="page">数学题库</a>
+    <a href="skills.html" data-nav="skills">Skills</a>
+    <a href="voice.html" data-nav="voice">配音</a>
+    <a href="about.html" data-nav="about">关于</a>
+  </div>
+
+  <main id="main" class="math-main wrap">
+    <div class="math-screen">
+      <header class="math-heading">
+        <div>
+          <h1>上海数学题库</h1>
+          <p>查找题目，回到原卷，把需要再练的题留下来。</p>
+        </div>
+        <p class="math-collection" id="math-collection">正在读取题库…</p>
+      </header>
+
+      <noscript><div class="math-notice">请启用 JavaScript 以浏览、筛选和收藏题目。题库数据随本站提供，无需登录。</div></noscript>
+      <div class="math-view-tabs" role="tablist" aria-label="题库视图">
+        <button id="tab-questions" type="button" role="tab" aria-selected="true" aria-controls="panel-questions" data-view="questions">题目练习 <span id="question-total">0</span></button>
+        <button id="tab-papers" type="button" role="tab" aria-selected="false" aria-controls="panel-papers" tabindex="-1" data-view="papers">试卷与来源 <span id="paper-total">0</span></button>
+      </div>
+
+      <div class="math-workspace">
+        <aside class="math-filter-panel" aria-label="筛选题目和资料">
+          <div class="math-filter-title"><h2>筛选</h2><button class="math-reset" id="math-reset" type="button">清除筛选</button></div>
+          <form id="math-filters" role="search">
+            <fieldset class="math-stage-field">
+              <legend>学段</legend>
+              <div class="math-stages" id="math-stages">
+                <button type="button" data-stage="" aria-pressed="true">全部学段 <span>0</span></button>
+                <button type="button" data-stage="小学" aria-pressed="false">小学 <span>0</span></button>
+                <button type="button" data-stage="初中" aria-pressed="false">初中 <span>0</span></button>
+                <button type="button" data-stage="高中" aria-pressed="false">高中 <span>0</span></button>
+              </div>
+            </fieldset>
+            <label class="math-field" for="math-search"><span>关键词</span><input id="math-search" name="q" type="search" placeholder="题目、知识点或试卷名称" maxlength="120" autocomplete="off" /></label>
+            <label class="math-field" for="math-year"><span>年份</span><select id="math-year" name="year"><option value="">全部年份</option></select></label>
+            <div id="math-question-filters">
+              <label class="math-field" for="math-topic"><span>知识点</span><select id="math-topic" name="topic"><option value="">全部知识点</option></select></label>
+              <label class="math-field" for="math-type"><span>题型</span><select id="math-type" name="type"><option value="">全部题型</option></select></label>
+              <fieldset class="math-personal-field">
+                <legend>我的练习</legend>
+                <label class="math-check"><input id="math-favorite" type="checkbox" /><span>只看收藏 <b id="favorite-count">0</b></span></label>
+                <label class="math-check"><input id="math-mistake" type="checkbox" /><span>只看错题 <b id="mistake-count">0</b></span></label>
+              </fieldset>
+            </div>
+          </form>
+          <p class="math-local-note">收藏与错题仅保存在本浏览器，不会跨设备同步。清除浏览器数据会删除记录。</p>
+          <p class="math-storage-notice" id="math-storage-notice" role="status" hidden></p>
+        </aside>
+
+        <div class="math-results">
+          <div class="math-results-top">
+            <div><h2 id="math-results-heading">题目练习</h2><p id="math-result-count" role="status" aria-live="polite" aria-atomic="true">正在读取数据…</p></div>
+            <div class="math-print-controls" id="math-print-controls">
+              <label class="math-check"><input id="math-print-answers" type="checkbox" /><span>打印含答案</span></label>
+              <button type="button" class="math-print-button" id="math-print" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7zM17 11h.01"/></svg>打印筛选题目</button>
+            </div>
+          </div>
+          <div id="math-active-paper" class="math-active-paper" hidden></div>
+          <div class="math-scope-note" id="math-scope-note">题目与来源数量分别统计；资料索引不代表已完整录入整张试卷。</div>
+          <section id="panel-questions" role="tabpanel" aria-labelledby="tab-questions" tabindex="0">
+            <div id="math-question-list"></div>
+          </section>
+          <section id="panel-papers" role="tabpanel" aria-labelledby="tab-papers" tabindex="0" hidden>
+            <p class="math-source-intro">每份资料保留发布机构与原始链接。小学资料以教学、测评资料为主；中考、高考真题按原卷来源整理。</p>
+            <div id="math-paper-list"></div>
+          </section>
+          <div id="math-empty" class="math-empty" hidden></div>
+        </div>
+      </div>
+    </div>
+    <div class="math-print-area" id="math-print-area" aria-hidden="true"></div>
+  </main>
+  <footer class="site-footer math-footer">
+    <div class="wrap"><div class="footer-bottom"><span>© <span data-year>2026</span> <span data-bind="brand">小佑</span></span><span>题目以原卷为准 · 保留出处，便于核对</span><a href="about.html#contact">反馈题目问题</a></div></div>
+  </footer>
+  <script src="assets/js/data.js?v=icon20261102"></script>
+  <script src="assets/js/main.js?v=dafeijing069"></script>
+  <script src="assets/js/math-data.js?v=20261209"></script>
+  <script src="assets/js/math.js?v=20261209"></script>
+</body>
+</html>

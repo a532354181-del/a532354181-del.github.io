@@ -81,6 +81,19 @@ window.SITE_DATA = {
   */
   works: [
     {
+      id: "shanghai-math",
+      title: "上海数学题库",
+      summary: "按学段、考点与年份查题，追溯试卷出处；收藏、错题复习和打印题单。首批收录已核对题目与官方教学题样。",
+      type: "网站",
+      year: "2026",
+      hue: 168,
+      icon: "table",
+      tags: ["小学 / 初中 / 高中", "来源可追溯"],
+      link: "math.html",
+      linkLabel: "进入题库",
+      featured: true
+    },
+    {
       id: "dafeijing",
       title: "大肥鲸 · 桌面陪伴与工作台",
       summary: "Windows 11 桌宠与新版 AI 工作台：项目会话、文件附件与简洁链接、本地待办及早报自动接收。",

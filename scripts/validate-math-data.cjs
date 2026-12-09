@@ -32,7 +32,10 @@ for (const q of bank.questions) {
   assert.equal(q.year, paper.year, `年份与来源不一致: ${q.id}`);
   assert.ok(q.number && q.grade && q.stem && q.answer && q.sourceNote, `题目字段不完整: ${q.id}`);
   assert.ok(q.verified === true, `未核验题目不可混入公开题库: ${q.id}`);
-  assert.ok(q.analysis.length && q.topics.length && Array.isArray(q.options), `缺少解析/标签: ${q.id}`);
+  assert.ok(['sourced','original'].includes(q.origin), `未标明题目来源性质: ${q.id}`);
+  assert.ok(Array.isArray(q.analysis) && q.analysis.length && q.analysis.every(x=>typeof x==='string'&&x.trim()), `缺少可显示的逐步解析: ${q.id}`);
+  assert.ok(Array.isArray(q.topics) && q.topics.length && q.topics.every(x=>typeof x==='string'&&x.trim()) && Array.isArray(q.options) && q.options.every(x=>typeof x==='string'&&x.trim()), `缺少解析/标签: ${q.id}`);
+  if(q.sourceUrl)assert.ok(['https:','http:'].includes(new URL(q.sourceUrl).protocol),`题目定位链接无效: ${q.id}`);
   assert.ok(!/NaN|undefined|Infinity|\[object Object\]|0\.30000000000000004/.test([q.stem,q.answer,...q.analysis].join(' ')), `无效渲染内容: ${q.id}`);
   const normalizedStem = q.stem.normalize('NFKC').replace(/[\s，。；：、,.;:]/g,'');
   assert.ok(!stems.has(normalizedStem), `题干重复: ${q.id} / ${stems.get(normalizedStem)}`);
@@ -59,6 +62,10 @@ if (bank.questions.some(q=>q.origin==='original')) {
   for (const [family,count] of families) assert.ok(count<=25, `单一题型变式超过25题: ${family}`);
   const audit=JSON.parse(fs.readFileSync(path.join(root,'assets/data/math-audit.json'),'utf8'));
   const auditById=new Map(audit.results.map(a=>[a.id,a]));
+  assert.equal(audit.questionCount,bank.questions.length,'审计题目总数与题库不符');
+  assert.equal(audit.originalCount,bank.questions.filter(q=>q.origin==='original').length,'审计原创题量与题库不符');
+  assert.equal(audit.sourcedCount,bank.questions.filter(q=>q.origin==='sourced').length,'审计来源题量与题库不符');
+  assert.equal(audit.finalStemRecomputed,audit.originalCount,'最终题面重解未覆盖全部原创题');
   assert.equal(audit.results.length,bank.questions.length,'公开审计记录数量不匹配');
   assert.equal(auditById.size,bank.questions.length,'公开审计记录ID重复');
   for (const q of bank.questions) {

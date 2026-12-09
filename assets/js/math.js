@@ -44,8 +44,9 @@
       return true;
     }).map(function (q) {
       // All content is rendered as escaped text. Optional markup fields are intentionally ignored.
-      return { id: text(q.id), paperId: text(q.paperId), number: text(q.number), stage: q.stage, grade: text(q.grade), year: normalizedYear(q.year), type: text(q.type), topics: strings(q.topics), stem: text(q.stem), options: strings(q.options), answer: text(q.answer), analysis: strings(q.analysis), sourceNote: text(q.sourceNote), verified: q.verified === true, origin: q.origin === "original" ? "original" : "sourced", difficulty: text(q.difficulty), family: text(q.family), verification: q.verification && q.verification.status === "passed" ? text(q.verification.method) : "" };
+      return { id: text(q.id), paperId: text(q.paperId), number: text(q.number), stage: q.stage, grade: text(q.grade), year: normalizedYear(q.year), type: text(q.type), topics: strings(q.topics), stem: text(q.stem), options: strings(q.options), answer: text(q.answer), analysis: strings(q.analysis), sourceNote: text(q.sourceNote), sourceUrl: safeUrl(q.sourceUrl), verified: q.verified === true, origin: q.origin === "original" ? "original" : "sourced", difficulty: text(q.difficulty), family: text(q.family), practiceTrack: text(q.practiceTrack), addedBatch: text(q.addedBatch), verification: q.verification && q.verification.status === "passed" ? text(q.verification.method) : "" };
     });
+    var latestBatch = raw && raw.latestBatch ? text(raw.latestBatch.id) : "";
     var knownIds = new Set(questions.map(function (q) { return q.id; }));
     var paperCounts = new Map();
     questions.forEach(function (q) { paperCounts.set(q.paperId, (paperCounts.get(q.paperId) || 0) + 1); });
@@ -65,17 +66,18 @@
         topic: params.get("topic") || "", type: params.get("type") || "",
         grade: params.get("grade") || "", category: params.get("category") || "",
         origin: ["original", "sourced"].includes(params.get("origin")) ? params.get("origin") : "", difficulty: params.get("difficulty") || "", page: pageNumber(params.get("page")),
-        favorite: params.get("favorite") === "1", mistake: params.get("mistake") === "1",
+        recent: params.get("recent") === "1", favorite: params.get("favorite") === "1", mistake: params.get("mistake") === "1",
         paper: paperMap.has(params.get("paper")) ? params.get("paper") : ""
       };
     }
 
     function syncUrl() {
       var url = new URL(window.location.href);
-      ["view", "stage", "q", "year", "topic", "type", "grade", "category", "origin", "difficulty", "page", "favorite", "mistake", "paper"].forEach(function (key) { url.searchParams.delete(key); });
+      ["view", "stage", "q", "year", "topic", "type", "grade", "category", "origin", "difficulty", "page", "recent", "favorite", "mistake", "paper"].forEach(function (key) { url.searchParams.delete(key); });
       if (state.view === "papers") url.searchParams.set("view", "papers");
       ["stage", "q", "year", "topic", "type", "grade", "category", "origin", "difficulty", "paper"].forEach(function (key) { if (state[key]) url.searchParams.set(key, state[key]); });
       if (state.view === "questions" && state.page > 1) url.searchParams.set("page", String(state.page));
+      if (state.recent) url.searchParams.set("recent", "1");
       if (state.favorite) url.searchParams.set("favorite", "1");
       if (state.mistake) url.searchParams.set("mistake", "1");
       try { window.history.replaceState(null, "", url.href); } catch (error) { /* Browsing from a local file may restrict history. */ }
@@ -132,6 +134,7 @@
     function syncControls() {
       $("#math-origin").value = state.origin;
       $("#math-search").value = state.q;
+      $("#math-recent").checked = state.recent;
       $("#math-favorite").checked = state.favorite;
       $("#math-mistake").checked = state.mistake;
       updateFilterChoices();
@@ -139,8 +142,8 @@
 
     function questionMatches(q) {
       var paper = paperMap.get(q.paperId);
-      var haystack = [q.stem, q.type, q.stage, q.grade, q.topics.join(" "), paper && paper.title, paper && paper.district, paper && paper.examType].join(" ").toLocaleLowerCase();
-      return (!state.origin || q.origin === state.origin) && (!state.difficulty || q.difficulty === state.difficulty) && (!state.stage || q.stage === state.stage) && (!state.grade || q.grade === state.grade) && (!state.category || (paper && paper.examType === state.category)) && (!state.year || String(q.year) === state.year) && (!state.topic || q.topics.indexOf(state.topic) >= 0) && (!state.type || q.type === state.type) && (!state.paper || q.paperId === state.paper) && (!state.favorite || records.favorites.has(q.id)) && (!state.mistake || records.mistakes.has(q.id)) && (!state.q.trim() || haystack.includes(state.q.trim().toLocaleLowerCase()));
+      var haystack = [q.stem, q.type, q.stage, q.grade, q.topics.join(" "), q.practiceTrack, paper && paper.title, paper && paper.district, paper && paper.examType].join(" ").toLocaleLowerCase();
+      return (!state.recent || (latestBatch && q.addedBatch === latestBatch)) && (!state.origin || q.origin === state.origin) && (!state.difficulty || q.difficulty === state.difficulty) && (!state.stage || q.stage === state.stage) && (!state.grade || q.grade === state.grade) && (!state.category || (paper && paper.examType === state.category)) && (!state.year || String(q.year) === state.year) && (!state.topic || q.topics.indexOf(state.topic) >= 0) && (!state.type || q.type === state.type) && (!state.paper || q.paperId === state.paper) && (!state.favorite || records.favorites.has(q.id)) && (!state.mistake || records.mistakes.has(q.id)) && (!state.q.trim() || haystack.includes(state.q.trim().toLocaleLowerCase()));
     }
 
     function paperMatches(p) {
@@ -162,12 +165,12 @@
     function analysisHtml(q) { return q.analysis.length ? q.analysis.map(function (step) { return '<p>' + esc(step) + '</p>'; }).join("") : '<p>解析暂未整理，请查看原卷或原始资料。</p>'; }
     function sourceHtml(q) {
       var p = paperMap.get(q.paperId);
-      return '<div class="math-source"><span>出处</span>' + (p ? (p.url ? '<a href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' + esc(p.title) + '</a>' : '<span>' + esc(p.title) + '</span>') : '<span>出处尚未登记</span>') + '<span>' + esc(questionNumber(q)) + '</span>' + (q.sourceNote ? '<span class="math-source-note">' + esc(q.sourceNote) + '</span>' : "") + '</div>';
+      return '<div class="math-source"><span>出处</span>' + (p ? ((q.sourceUrl || p.url) ? '<a href="' + esc(q.sourceUrl || p.url) + '" target="_blank" rel="noopener noreferrer">' + esc(p.title) + '</a>' : '<span>' + esc(p.title) + '</span>') : '<span>出处尚未登记</span>') + '<span>' + esc(questionNumber(q)) + '</span>' + (q.sourceNote ? '<span class="math-source-note">' + esc(q.sourceNote) + '</span>' : "") + '</div>';
     }
 
     function questionHtml(q) {
       var sourcePaper = paperMap.get(q.paperId);
-      var meta = [q.stage, q.grade, q.year, q.type, q.difficulty, sourcePaper && sourcePaper.examType, sourcePaper && sourcePaper.kind].filter(Boolean);
+      var meta = [q.stage, q.grade, q.year, q.type, q.difficulty, q.practiceTrack, sourcePaper && sourcePaper.examType, sourcePaper && sourcePaper.kind].filter(Boolean);
       return '<article class="math-question"><div class="math-question-top"><div><div class="math-question-meta">' + meta.map(function (v) { return '<span>' + esc(v) + '</span>'; }).join("") + (q.verified ? '<span class="math-verified">' + (q.origin === 'original' ? '逐题程序校验' : '题面与答案已核对') + '</span>' : '<span>待核对</span>') + '</div><h3 class="math-question-number">' + esc(questionNumber(q)) + '</h3></div><div class="math-question-actions">' + markButton(q, "favorites") + markButton(q, "mistakes") + '</div></div><div class="math-question-content"><p class="math-stem">' + esc(q.stem) + '</p>' + optionsHtml(q) + (q.topics.length ? '<div class="math-topics">' + q.topics.map(function (topic) { return '<span class="math-topic">' + esc(topic) + '</span>'; }).join("") + '</div>' : "") + sourceHtml(q) + '</div><details class="math-solution" data-solution="' + esc(q.id) + '"><summary>查看答案与解析</summary><div class="math-solution-body"><p class="math-solution-label">答案</p><p class="math-answer-value">' + esc(q.answer || "答案暂未整理，请核对原始资料。") + '</p><p class="math-solution-label">解析</p><div class="math-analysis">' + analysisHtml(q) + '</div>' + (q.verification ? '<p class="math-verification-note">本题校验：' + esc(q.verification) + '。<a href="math-quality.html">查看检查说明</a></p>' : '') + '</div></details></article>';
     }
 
@@ -213,7 +216,7 @@
     function render() {
       var openSolutions = new Set($$("[data-solution][open]").map(function (node) { return node.dataset.solution; }));
       var isQuestions = state.view === "questions";
-      var filterKey = JSON.stringify([state.view, state.stage, state.origin, state.difficulty, state.q, state.year, state.topic, state.type, state.grade, state.category, state.paper, state.favorite, state.mistake]);
+      var filterKey = JSON.stringify([state.view, state.stage, state.origin, state.difficulty, state.q, state.year, state.topic, state.type, state.grade, state.category, state.paper, state.recent, state.favorite, state.mistake]);
       if (lastFilterKey && lastFilterKey !== filterKey) state.page = 1;
       lastFilterKey = filterKey;
       visibleQuestions = questions.filter(questionMatches);
@@ -222,6 +225,7 @@
       pageQuestions = visibleQuestions.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE);
       $("#question-total").textContent = String(questions.length);
       $("#paper-total").textContent = String(papers.length);
+      $("#recent-count").textContent = String(questions.filter(function (q) { return latestBatch && q.addedBatch === latestBatch; }).length);
       $("#favorite-count").textContent = String(records.favorites.size);
       $("#mistake-count").textContent = String(records.mistakes.size);
       $$("[data-view]").forEach(function (button) {
@@ -253,7 +257,7 @@
     }
 
     function clearFilters() {
-      state = { view: state.view, stage: "", q: "", year: "", topic: "", type: "", grade: "", category: "", origin: "", difficulty: "", page: 1, favorite: false, mistake: false, paper: "" };
+      state = { view: state.view, stage: "", q: "", year: "", topic: "", type: "", grade: "", category: "", origin: "", difficulty: "", page: 1, recent: false, favorite: false, mistake: false, paper: "" };
       syncControls();
       render();
     }
@@ -269,10 +273,11 @@
       visibleQuestions = questions.filter(questionMatches);
       var includeAnswers = $("#math-print-answers").checked;
       var printQuestions = $("#math-print-range").value === "all" && visibleQuestions.length <= 200 ? visibleQuestions : pageQuestions;
-      var filters = [state.stage || "全部学段", state.grade, state.category, state.difficulty, state.origin === "original" ? "原创专项练习" : state.origin === "sourced" ? "真题与公开资料" : "", $("#math-print-range").value === "all" && visibleQuestions.length <= 200 ? "全部筛选结果" : "第 " + state.page + " 页", state.year && state.year + " 年", state.topic, state.type, state.q && "关键词：" + state.q, state.favorite && "已收藏", state.mistake && "错题", state.paper && paperMap.get(state.paper).title].filter(Boolean);
+      var filters = [state.stage || "全部学段", state.grade, state.category, state.difficulty, state.origin === "original" ? "原创专项练习" : state.origin === "sourced" ? "真题与公开资料" : "", $("#math-print-range").value === "all" && visibleQuestions.length <= 200 ? "全部筛选结果" : "第 " + state.page + " 页", state.year && state.year + " 年", state.topic, state.type, state.q && "关键词：" + state.q, state.recent && "本次新增", state.favorite && "已收藏", state.mistake && "错题", state.paper && paperMap.get(state.paper).title].filter(Boolean);
       $("#math-print-area").innerHTML = '<h1>上海数学练习</h1><p class="math-print-meta">' + esc(filters.join(" / ")) + '<br>共 ' + printQuestions.length + ' 道题' + (includeAnswers ? ' · 含答案与解析' : ' · 不含答案') + '</p>' + printQuestions.map(function (q, index) {
         var p = paperMap.get(q.paperId);
-        return '<article class="math-print-question"><h2>' + (index + 1) + '. ' + esc([q.stage, q.year, q.type].filter(Boolean).join(" / ")) + '</h2><p class="math-stem">' + esc(q.stem) + '</p>' + optionsHtml(q) + '<p class="math-print-source">出处：' + esc(p ? p.title : "尚未登记") + '，' + esc(questionNumber(q)) + (p && p.url ? '<br>' + esc(p.url) : "") + '</p>' + (includeAnswers ? '<div class="math-print-solution"><h3>答案</h3><p class="math-answer-value">' + esc(q.answer || "暂未整理") + '</p><h3>解析</h3><div class="math-analysis">' + analysisHtml(q) + '</div></div>' : '<div class="math-print-space"></div>') + '</article>';
+        var printSourceUrl = q.sourceUrl || (p && p.url);
+        return '<article class="math-print-question"><h2>' + (index + 1) + '. ' + esc([q.stage, q.year, q.type].filter(Boolean).join(" / ")) + '</h2><p class="math-stem">' + esc(q.stem) + '</p>' + optionsHtml(q) + '<p class="math-print-source">出处：' + esc(p ? p.title : "尚未登记") + '，' + esc(questionNumber(q)) + (printSourceUrl ? '<br>' + esc(printSourceUrl) : "") + '</p>' + (includeAnswers ? '<div class="math-print-solution"><h3>答案</h3><p class="math-answer-value">' + esc(q.answer || "暂未整理") + '</p><h3>解析</h3><div class="math-analysis">' + analysisHtml(q) + '</div></div>' : '<div class="math-print-space"></div>') + '</article>';
       }).join("");
     }
 
@@ -281,7 +286,7 @@
     $("#math-filters").addEventListener("submit", function (event) { event.preventDefault(); clearTimeout(searchTimer); state.q = $("#math-search").value; state.page = 1; render(); });
     $("#math-search").addEventListener("input", function () { state.q = this.value; clearTimeout(searchTimer); searchTimer = setTimeout(render, 160); });
     ["year", "topic", "type", "grade", "category", "difficulty"].forEach(function (key) { $("#math-" + key).addEventListener("change", function () { state[key] = this.value; render(); }); });
-    ["favorite", "mistake"].forEach(function (key) { $("#math-" + key).addEventListener("change", function () { state[key] = this.checked; render(); }); });
+    ["recent", "favorite", "mistake"].forEach(function (key) { $("#math-" + key).addEventListener("change", function () { state[key] = this.checked; render(); }); });
     $("#math-origin").addEventListener("change", function () { state.origin = this.value; state.paper = ""; updateFilterChoices(); render(); });
     $("#math-print-range").addEventListener("change", updatePrintControls);
     $("#math-reset").addEventListener("click", clearFilters);
@@ -315,7 +320,7 @@
       if (button.hasAttribute("data-open-paper")) {
         var p = paperMap.get(button.dataset.openPaper);
         if (!p) return;
-        state = { view: "questions", stage: p.stage, q: "", year: "", topic: "", type: "", grade: "", category: "", origin: p.origin, difficulty: "", page: 1, favorite: false, mistake: false, paper: p.id };
+        state = { view: "questions", stage: p.stage, q: "", year: "", topic: "", type: "", grade: "", category: "", origin: p.origin, difficulty: "", page: 1, recent: false, favorite: false, mistake: false, paper: p.id };
         syncControls(); render(); $("#tab-questions").focus();
       }
       if (button.hasAttribute("data-clear")) { clearFilters(); $("#math-search").focus(); }

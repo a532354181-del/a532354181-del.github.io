@@ -1,0 +1,8 @@
+[
+  {"key":"primary","count":1000,"finalReport":"verification-independent.json"},
+  {"key":"middle","count":1000,"finalReport":"verify-audit.json"},
+  {"key":"high","count":1000,"finalReport":"text-audit.json"},
+  {"key":"primary-r4","count":600,"finalReport":"verify-audit.json","addedBatch":"2026-12-09-r4"},
+  {"key":"middle-r4","count":600,"finalReport":"verify-audit.json","addedBatch":"2026-12-09-r4"},
+  {"key":"high-r4","count":600,"finalReport":"verify-audit.json","addedBatch":"2026-12-09-r4"}
+]

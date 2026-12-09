@@ -37,6 +37,7 @@ body[data-page="math"] .bg-layer::after { opacity: .22; }
 .math-check input { accent-color: var(--accent); width: 15px; height: 15px; flex: 0 0 auto; }
 .math-check span { display: inline-flex; align-items: center; gap: 7px; }
 .math-check b { font-size: 12px; font-weight: 400; color: var(--text); }
+.math-recent-check { margin-bottom: 17px; }
 .math-local-note { margin-top: 24px; font-size: 12px; line-height: 1.9; color: #8d9bb3; max-width: 31em; }
 .math-storage-notice { margin-top: 12px; font-size: 12px; color: var(--warm); }
 .math-results { min-width: 0; }

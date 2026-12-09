@@ -11,7 +11,10 @@ const hash=q=>crypto.createHash('sha256').update(JSON.stringify({stem:q.stem,opt
 fs.mkdirSync(path.join(root,'work'),{recursive:true});
 const temporary=fs.mkdtempSync(path.join(root,'work','math-verify-'));
 let checked=0;
-for(const stage of ['primary','middle','high']){
+const manifest=JSON.parse(fs.readFileSync(path.join(__dirname,'math-generators/manifest.json'),'utf8'));
+const seen=new Set();
+for(const group of manifest){
+  const stage=group.key;
   const src=path.join(__dirname,'math-generators',stage),out=path.join(temporary,stage);
   fs.mkdirSync(out,{recursive:true});
   for(const file of fs.readdirSync(src).filter(name=>name.endsWith('.cjs')))fs.copyFileSync(path.join(src,file),path.join(out,file));
@@ -23,10 +26,10 @@ for(const stage of ['primary','middle','high']){
   }
   const raw=JSON.parse(fs.readFileSync(path.join(out,'questions.json'),'utf8'));
   const questions=Array.isArray(raw)?raw:raw.questions;
-  assert.equal(questions.length,1000);
-  for(const q of questions){assert.ok(current.has(q.id),'Unknown original '+q.id);assert.equal(hash(q),hash(current.get(q.id)),q.id+' differs from verified generator output');checked++;}
+  assert.equal(questions.length,group.count);
+  for(const q of questions){assert.ok(!seen.has(q.id),'Repeated generated ID '+q.id);seen.add(q.id);assert.ok(current.has(q.id),'Unknown original '+q.id);assert.equal(hash(q),hash(current.get(q.id)),q.id+' differs from verified generator output');checked++;}
 }
 assert.equal(checked,current.size);
-assert.equal(checked,3000);
-console.log('全量原创题：3000道重新生成、逐题验算、最终题面重解及发布内容一致性检查通过。');
+assert.equal(checked,manifest.reduce((n,g)=>n+g.count,0));
+console.log('全量原创题：'+checked+'道重新生成、逐题验算、最终题面重解及发布内容一致性检查通过。');
 console.log('本次检查证据保存在 '+temporary);

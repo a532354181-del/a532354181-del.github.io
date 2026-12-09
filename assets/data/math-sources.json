@@ -1,0 +1,3377 @@
+{
+  "updatedAt": "2026-12-09",
+  "latestBatch": {
+    "id": "2026-12-09-r4",
+    "title": "拓展与综合训练",
+    "date": "2026-12-09"
+  },
+  "papers": [
+    {
+      "id": "sh-2008-gaokao-science",
+      "title": "2008年上海高考数学（理科）",
+      "stage": "高中",
+      "year": 2008,
+      "district": "上海",
+      "examType": "高考",
+      "publisher": "上海市教育考试院",
+      "url": "https://www.shmeea.edu.cn/page/02200/20090513/4011.html",
+      "kind": "官方原卷",
+      "publishedAt": "2009-05-13",
+      "note": "官网含试题与答案图片。试题年份为2008，网页发布于2009；首批录入第1—3题。历史卷不代表现行考纲。"
+    },
+    {
+      "id": "sh-2017-gaokao",
+      "title": "2017年上海高考数学",
+      "stage": "高中",
+      "year": 2017,
+      "district": "上海",
+      "examType": "高考",
+      "publisher": "锦成教育（公开转载）",
+      "url": "https://jhcee.cn/upload/file/20180521/1526892172303381.pdf",
+      "kind": "公开转载",
+      "note": "8页PDF，题目第1页，参考答案第7页。本站选录基础题并独立编写解析；来源为机构转载。"
+    },
+    {
+      "id": "sh-2015-zhongkao",
+      "title": "2015年上海市初中毕业统一学业考试数学",
+      "stage": "初中",
+      "year": 2015,
+      "district": "上海",
+      "examType": "中考",
+      "publisher": "上海新东方（公开转载）",
+      "url": "https://file.xdf.cn/uploads/150617/638_150617180028pNM0xKDG8j7ejhYm.pdf",
+      "kind": "公开转载",
+      "note": "新东方公开试卷与解析资料。选录题目的解析由本站另行编写；完整题面以PDF为准。"
+    },
+    {
+      "id": "ln-2006-g3",
+      "title": "龙南小学2006学年第一学期三年级数学期末卷",
+      "stage": "小学",
+      "year": 2006,
+      "district": "徐汇区",
+      "examType": "校本期末",
+      "publisher": "上海市徐汇区龙南小学",
+      "url": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25124",
+      "kind": "官方原卷",
+      "publishedAt": "2007-03-01",
+      "note": "学校公开的历史校本试卷，2006为学年；未附官方答案，本站答案独立验算。年级按原卷记录，不代表现行教材进度。"
+    },
+    {
+      "id": "ln-2006-g4",
+      "title": "龙南小学2006学年第一学期四年级数学期末卷",
+      "stage": "小学",
+      "year": 2006,
+      "district": "徐汇区",
+      "examType": "校本期末",
+      "publisher": "上海市徐汇区龙南小学",
+      "url": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25125",
+      "kind": "官方原卷",
+      "publishedAt": "2007-03-01",
+      "note": "学校公开的历史校本试卷，2006为学年；未附官方答案。本站选取无图题，答案独立验算。"
+    },
+    {
+      "id": "ln-2006-g5",
+      "title": "龙南小学2006学年第一学期五年级数学期终卷",
+      "stage": "小学",
+      "year": 2006,
+      "district": "徐汇区",
+      "examType": "校本期末",
+      "publisher": "上海市徐汇区龙南小学",
+      "url": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25126",
+      "kind": "官方原卷",
+      "publishedAt": "2007-03-01",
+      "note": "学校公开的历史校本试卷；年级按原卷记录，2006为学年，题目适用年级需结合当前教材。未附官方答案。"
+    },
+    {
+      "id": "xh-2023-assessment",
+      "title": "小学周长与面积教学测评题样",
+      "stage": "小学",
+      "year": null,
+      "district": "徐汇区",
+      "examType": "教学测评题样",
+      "publisher": "徐汇教师网／上海市世外小学",
+      "url": "https://tpd.xhedu.sh.cn/cms/app/info/doc/index.php/93046",
+      "kind": "官方资料",
+      "publishedAt": "2023-11-20",
+      "note": "2023年发布的教学研究文章，含前测题与PDF；未载独立考试年份。属于教学题样，不是市级统考试卷，暂仅收录来源。"
+    },
+    {
+      "id": "ln-2006-mid-g3",
+      "title": "龙南小学2006第一学期三年级数学中期练习卷",
+      "stage": "小学",
+      "year": 2006,
+      "district": "徐汇区",
+      "examType": "校本练习",
+      "publisher": "上海市徐汇区龙南小学／三年级教研组",
+      "url": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25083",
+      "kind": "官方原卷",
+      "publishedAt": "2006-12-08",
+      "note": "学校公开的历史校本练习卷，卷首标注2006/11。选录4道无图题，未附官方答案；解析独立编写，年级按原卷记录。"
+    },
+    {
+      "id": "ln-2006-mid-g4",
+      "title": "龙南小学2006第一学期四年级数学中期练习卷",
+      "stage": "小学",
+      "year": 2006,
+      "district": "徐汇区",
+      "examType": "校本练习",
+      "publisher": "上海市徐汇区龙南小学／四年级教研组",
+      "url": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25084",
+      "kind": "官方原卷",
+      "publishedAt": "2006-12-08",
+      "note": "学校公开的历史校本练习卷，卷首标注2006/11。选录4道无图题，未附官方答案；不能据此推定当前教材进度。"
+    },
+    {
+      "id": "xh-2023-meeting",
+      "title": "五年级相遇问题教学题样",
+      "stage": "小学",
+      "year": null,
+      "district": "徐汇区",
+      "examType": "教学测评题样",
+      "publisher": "徐汇教师网／漕开发实小",
+      "url": "https://tpd.xhedu.sh.cn/cms/app/info/doc/index.php/92937",
+      "kind": "官方资料",
+      "publishedAt": "2023-09-08",
+      "note": "黄金老师公开的五年级第二学期相遇问题课例，选录4道完整文字例题。2023为文章发布年，未载独立考试年份；公路里程是原题设定，非交通查询数据。解析独立编写。"
+    },
+    {
+      "id": "xh-2026-geometry-homework",
+      "title": "五年级几何单元作业题样",
+      "stage": "小学",
+      "year": null,
+      "district": "徐汇区",
+      "examType": "教学测评题样",
+      "publisher": "徐汇教师网／徐汇实验小学",
+      "url": "https://tpd.xhedu.sh.cn/cms/app/info/doc/index.php/95127",
+      "kind": "官方资料",
+      "publishedAt": "2026-04-29",
+      "note": "孙晶老师公开的五年级几何单元作业设计文章，选取3道条件完整的文字任务。2026为文章发布年，非试卷年份；原文无统一题号，按章节定位，解析独立编写。"
+    },
+    {
+      "id": "sh-2022-zhongkao-recall",
+      "title": "2022年上海市中考数学（回忆版）",
+      "stage": "初中",
+      "year": 2022,
+      "district": "上海",
+      "examType": "中考",
+      "publisher": "教习网（公开转载）",
+      "url": "https://jx.panqjy.cn/doc-14846957.html",
+      "kind": "回忆版转载",
+      "note": "回忆版，不是官方原卷。选录第4、7、8、11题；另以同站文字版交叉核对。其余题存在排版或答案问题，未据此收录。"
+    },
+    {
+      "id": "sh-2023-zhongkao-public",
+      "title": "2023年上海市中考数学（公开转载）",
+      "stage": "初中",
+      "year": 2023,
+      "district": "上海",
+      "examType": "中考",
+      "publisher": "考试卷网（公开转载）",
+      "url": "https://kaosj.com/papers/2023/07/2023-zhongkao-math-shanghai-066c38dd96-paper/",
+      "kind": "公开转载",
+      "note": "非官方发布。选录第7、8、11、12题，题意与答案另作交叉核对；不采用有缺字、图形条件争议的题。"
+    },
+    {
+      "id": "sh-2024-zhongkao-public",
+      "title": "2024年上海市中考数学（公开整理）",
+      "stage": "初中",
+      "year": 2024,
+      "district": "上海",
+      "examType": "中考",
+      "publisher": "美篇／署名上海市四平中学尹永林（个人公开整理）",
+      "url": "https://www.meipian.cn/5568kiov",
+      "kind": "公开转载",
+      "note": "作者个人公开整理，非学校或考试院正式发布。选录第7、8、11、12题，并与教习网同年卷交叉核对。"
+    },
+    {
+      "id": "cn-2015-junior-math-g8-a",
+      "title": "2015年全国初中数学联合竞赛（初二年级）第一试A卷",
+      "stage": "初中",
+      "year": 2015,
+      "district": "全国",
+      "examType": "初联",
+      "publisher": "家长帮公开附件（转载）",
+      "url": "https://atth.jzb.com/forum/201601/12/091848j5ck5i5hkukpkk5p.pdf",
+      "kind": "公开转载",
+      "note": "6页PDF，题名与年份以正文页眉为准，搜索结果的“2008”标题不正确。选录选择题1、2、4、5；属于全国初联历史卷，不标作上海卷，未核实官方发布渠道。"
+    },
+    {
+      "id": "sh-2022-gaokao-public",
+      "title": "2022年上海高考数学（公开转载）",
+      "stage": "高中",
+      "year": 2022,
+      "district": "上海",
+      "examType": "高考",
+      "publisher": "北京高考在线（公开转载）",
+      "url": "https://cdn.gaokzx.com/zixunzhan/202403/f969f612-7e61-4bee-9a1b-62631786fec0.pdf",
+      "kind": "公开转载",
+      "note": "PDF题头标注2022年7月7日，公开转载非考试院发布。选录第1、2、3、5、7题；题目按可见题面核对，解析独立编写。未录入转载中条件存疑的题目。"
+    },
+    {
+      "id": "sh-2023-gaokao-public",
+      "title": "2023年上海高考数学（公开转载）",
+      "stage": "高中",
+      "year": 2023,
+      "district": "上海",
+      "examType": "高考",
+      "publisher": "高考直通车（公开转载）",
+      "url": "https://img.gaokaozhitongche.com/resource/pdf/paper/202404/20240416095055_1PAkj4.pdf",
+      "kind": "公开转载",
+      "note": "PDF汇集多个排版版本。选录第2—5题，已交叉检查PDF第1页与第7页的条件、题号一致；解析独立编写。来源不是考试院官方原卷。"
+    },
+    {
+      "id": "sh-2024-gaokao-recalled",
+      "title": "2024年上海高考数学（回忆版）",
+      "stage": "高中",
+      "year": 2024,
+      "district": "上海",
+      "examType": "高考",
+      "publisher": "中国教育在线／掌上高考（公开转载）",
+      "url": "https://gaokao.eol.cn/shiti/sx/202406/t20240612_2615989.shtml",
+      "kind": "公开转载",
+      "publishedAt": "2024-06-12",
+      "note": "网页首张试题图片明确标注“回忆版”。选录第1、5、6、7题，保留此版本条件并独立验算；不作为考试院官方发布的原卷或解析。"
+    },
+    {
+      "id": "sh-2025-gaokao-collected",
+      "title": "2025年上海高考数学（网络收集版）",
+      "stage": "高中",
+      "year": 2025,
+      "district": "上海",
+      "examType": "高考",
+      "publisher": "掌上高考（网络收集版）",
+      "url": "https://static-gkcx.gaokao.cn/upload/zhenti/20250608/1749350923_8743.pdf",
+      "kind": "公开转载",
+      "note": "PDF首页明确标注网络收集。选录第3—6题；已目视核对公式、区间端点和概率分布，解析由本站独立编写。不是考试院官方原卷。"
+    },
+    {
+      "id": "workbook-ecnu-primary",
+      "title": "《一课一练》小学数学电子书参考入口",
+      "stage": "小学",
+      "year": null,
+      "district": "上海",
+      "examType": "练习册参考",
+      "publisher": "华东师范大学出版社·帮你学",
+      "url": "https://app.ecnupress.com.cn/app/dt/pd/1492998588",
+      "kind": "出版社资源",
+      "note": "官方平台列出一至四年级上下学期数学电子书，页面标注免费。本站核对了目录入口，尚未逐册核验阅读器、版次与题面；是否需要登录以平台为准，本批不将书目计为题目。"
+    },
+    {
+      "id": "sh-2022-selection-kmath",
+      "title": "网传2022上海中学自招数学题（公开转载）",
+      "stage": "初中",
+      "year": 2022,
+      "district": "上海",
+      "examType": "初升高自招",
+      "publisher": "KMath（第三方题库）",
+      "url": "https://kmath.cn/math/Share_Paper.aspx?paperid=491&t=print",
+      "kind": "公开转载·身份未确认",
+      "note": "网页标题标注2022上海中学自主招生，未找到学校官方原卷确认。选录前3道完整文字题，仅核对页面条件并独立验算；题号以网页顺序定位，不能据此认定校方出题。"
+    },
+    {
+      "id": "smk-primary-reference",
+      "title": "小升初“神秘考／SMK”网传资料目录",
+      "stage": "小学",
+      "year": null,
+      "district": "上海（来源自述）",
+      "examType": "神秘考参考（小升初）",
+      "publisher": "多课吧DOC8（第三方汇编）",
+      "url": "https://www.doc8.com/shengxue/xiaoxue-xiaoshengchu/2025-shanghai-mingxiao-xiaoshengchu-shenmikao-beikao-ziliao-heji/",
+      "kind": "线索待核实",
+      "note": "仅核对公开目录：列有回忆版、模拟卷等条目，涉及多个年份。未获取和核验卷内题目，也未确认学校、举办方或考试身份；不计入真题或练习题数量。完整资源的访问条件以来源页面为准。"
+    },
+    {
+      "id": "smk-middle-reference",
+      "title": "初升高自招／飞行考／“神秘考”网传目录",
+      "stage": "初中",
+      "year": null,
+      "district": "上海（来源自述）",
+      "examType": "神秘考参考（初升高）",
+      "publisher": "原创力文档（用户上传）",
+      "url": "https://max.book118.com/html/2024/0617/8046127072006101.shtm",
+      "kind": "线索待核实",
+      "publishedAt": "2024-06-18",
+      "note": "公开预览列有2023—2024自招、飞行考和SMK的汇编目录；正文未完整取得。付费文档，仅收录目录链接，不确认学校身份、真题性质或答案，不计入题目数量。"
+    },
+    {
+      "id": "workbook-ecnu-g7",
+      "title": "《一课一练》七年级数学增强版·第二学期配套讲解",
+      "stage": "初中",
+      "year": null,
+      "district": "上海",
+      "examType": "练习册参考",
+      "publisher": "华东师范大学出版社·教育汇",
+      "url": "https://app.ecnupress.com.cn/app/cm/pl/1479187947/46082-935258673bf6a9?j=2&l_id=214523&s=1",
+      "kind": "出版社资源",
+      "note": "出版社配套资源页，公开展示119个讲解条目的目录；完整视频为付费资源。未核对各题题面，本站未摘题；版次及教材适配需与手中书本核对，不标为免费全文或考试真题。"
+    },
+    {
+      "id": "workbook-sjtu-g7",
+      "title": "《数学课后精练卷》六、七年级第二学期·书目参考",
+      "stage": "初中",
+      "year": null,
+      "district": "上海",
+      "examType": "练习册参考",
+      "publisher": "上海交通大学出版社",
+      "url": "https://www.jiaodapress.com.cn/Data/List/202501xsml",
+      "kind": "出版社书目",
+      "note": "官方书目第271—272项介绍上海教材配套的六、七年级练习册，含课后练习与单元测试。此链接是图书目录和简介，不是整本练习册或免费题目下载；本批未摘题，选用前核对学制、版次与册次。"
+    },
+    {
+      "id": "workbook-sstp-g12",
+      "title": "《新高考新思路辅导与训练·数学（高三）》历史版参考",
+      "stage": "高中",
+      "year": null,
+      "district": "上海",
+      "examType": "练习册参考",
+      "publisher": "上海科学技术出版社",
+      "url": "https://www.sstp.com.cn/index.php/importantbook/1449.html",
+      "kind": "出版社书目",
+      "publishedAt": "2016-08-01",
+      "note": "出版社介绍与目录页，徐岳灿主编，ISBN 9787547830543。2016年历史版本，面向当时上海课程与考试改革；不能直接作为当前考纲依据。未核验样章正文，本批未摘题。"
+    },
+    {
+      "id": "sh-mh-smk-public-preview",
+      "title": "网传闵行小升初SMK数学试卷（公开预览）",
+      "stage": "小学",
+      "year": null,
+      "district": "闵行区（网传）",
+      "examType": "神秘考参考（小升初）",
+      "publisher": "夜雨聆风学习网／奇点小升初（网传转载）",
+      "url": "https://www.yeyulingfeng.com/a/1261612.html",
+      "kind": "网传题面·身份未确认",
+      "publishedAt": "2026-10-27",
+      "note": "网页称“2026年10月上海闵行黑马校”，但公开题纸只写“数学试卷”，未标学校及考试年份，故年份留空。仅核对公开首页的数学条件，不证明考试举办、学校归属或招生用途；未访问收费下载。"
+    },
+    {
+      "id": "r4-ln-money-lesson",
+      "title": "龙南小学《元、角、分——用小数表示》课堂练习",
+      "stage": "小学",
+      "year": null,
+      "publishedAt": "2007-11-06",
+      "district": "徐汇区",
+      "examType": "教学测评题样",
+      "publisher": "龙南小学 · 徐雯华",
+      "url": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25248",
+      "kind": "学校公开教案",
+      "note": "学校网站2007-11-06发布，网页未注明年级；这里摘录少量短题意并独立编写解析，不是统一考试真题。"
+    },
+    {
+      "id": "r4-xh-2014-similarity",
+      "title": "《徐汇教育》2014年7—8月合刊：九年级相似与比例线段作业",
+      "stage": "初中",
+      "year": null,
+      "publishedAt": "2014-07/08",
+      "district": "徐汇区",
+      "examType": "校本练习",
+      "publisher": "徐汇教师网 ·《徐汇教育》",
+      "url": "https://tpd.xhedu.sh.cn/cms/xhedu/201478.pdf#page=12",
+      "kind": "教研刊物题样",
+      "note": "刊物所载九年级第一学期24.1—24.2阶段练习，PDF第12—13页（印刷第11—12页）；2014为刊期而非考试年份。题意整理，答案与原刊核对，解析独立编写。"
+    },
+    {
+      "id": "r4-xn-trig-practice",
+      "title": "西南模范中学研究报告附录：三角针对性练习",
+      "stage": "高中",
+      "year": null,
+      "district": "徐汇区",
+      "examType": "校本练习",
+      "publisher": "上海市西南模范中学 · 肖伟／徐汇教师网",
+      "url": "https://tpd.xhedu.sh.cn/cms/app/info/doc/down.php?pAttachId=3357#page=21",
+      "kind": "教研报告题样",
+      "note": "《高中数学学困生的专业诊断与个性化指导实验研究报告》附录题纸，PDF第21、23页。资料未标明确考试年份，站内年级留为“年级未标”；数学条件经原图核对，解析独立编写，不复制学生姓名或手写解答。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "sh-2025-collected-3",
+      "paperId": "sh-2025-gaokao-collected",
+      "number": "3",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2025,
+      "type": "填空题",
+      "topics": [
+        "数列",
+        "等差数列"
+      ],
+      "stem": "等差数列的首项为−3，公差为2。求前6项之和。",
+      "options": [],
+      "answer": "12",
+      "analysis": [
+        "第6项为−3 + 5 × 2 = 7。",
+        "前6项和为6 × (−3 + 7)/2 = 12。"
+      ],
+      "sourceNote": "网络收集版PDF第1页第3题；已目视核对首项负号、公差及求和下标，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2025-collected-4",
+      "paperId": "sh-2025-gaokao-collected",
+      "number": "4",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2025,
+      "type": "填空题",
+      "topics": [
+        "二项式定理",
+        "组合数"
+      ],
+      "stem": "将 (2x − 1)⁵ 展开，求x³的系数。",
+      "options": [],
+      "answer": "80",
+      "analysis": [
+        "需从5个因式中取3个2x，另2个取−1。",
+        "系数为[5 × 4 / 2] × 2³ × (−1)² = 10 × 8 = 80。"
+      ],
+      "sourceNote": "网络收集版PDF第1页第4题；题意整理，已核对展开次数5和目标次数3，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2025-collected-5",
+      "paperId": "sh-2025-gaokao-collected",
+      "number": "5",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2025,
+      "type": "填空题",
+      "topics": [
+        "三角函数",
+        "值域"
+      ],
+      "stem": "自变量限定在闭区间[−π/2, π/4]，求cos x的取值范围。",
+      "options": [],
+      "answer": "[0, 1]",
+      "analysis": [
+        "cos x在[−π/2, 0]上从0增至1，在[0, π/4]上从1减至√2/2。",
+        "整个区间的最小值0和最大值1都能取到，故值域为[0, 1]。"
+      ],
+      "sourceNote": "网络收集版PDF第1页第5题；题意整理，已核对左右端点和闭区间符号，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2025-collected-6",
+      "paperId": "sh-2025-gaokao-collected",
+      "number": "6",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2025,
+      "type": "填空题",
+      "topics": [
+        "概率",
+        "数学期望"
+      ],
+      "stem": "随机变量X取5、6、7的概率依次是0.2、0.3、0.5。求E(X)。",
+      "options": [],
+      "answer": "6.3",
+      "analysis": [
+        "概率和为1。按取值与相应概率加权：E(X) = 5 × 0.2 + 6 × 0.3 + 7 × 0.5。",
+        "三项之和为1 + 1.8 + 3.5 = 6.3。"
+      ],
+      "sourceNote": "网络收集版PDF第1页第6题；将可见分布表整理为文字，已逐列核对，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2024-public-7",
+      "paperId": "sh-2024-zhongkao-public",
+      "number": "7",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2024,
+      "type": "填空题",
+      "topics": [
+        "整式",
+        "幂的运算"
+      ],
+      "stem": "求 (4x²)³ 的展开结果。",
+      "options": [],
+      "answer": "64x⁶",
+      "analysis": [
+        "分别求幂：4³ = 64，(x²)³ = x⁶。"
+      ],
+      "sourceNote": "美篇填空第7题；教习网doc-15934590同题答案交叉核对。解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2024-public-8",
+      "paperId": "sh-2024-zhongkao-public",
+      "number": "8",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2024,
+      "type": "填空题",
+      "topics": [
+        "整式",
+        "平方差公式"
+      ],
+      "stem": "展开乘积 (b + a)(b − a)。",
+      "options": [],
+      "answer": "b² − a²",
+      "analysis": [
+        "相同部分为b，相反部分为a，按平方差公式计算。"
+      ],
+      "sourceNote": "美篇填空第8题；教习网doc-15934590同题答案交叉核对。解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2024-public-11",
+      "paperId": "sh-2024-zhongkao-public",
+      "number": "11",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2024,
+      "type": "填空题",
+      "topics": [
+        "正比例函数",
+        "函数增减性"
+      ],
+      "stem": "正比例函数 y = kx 经过 (7, −13)。当 x 增大时，y 怎样变化？",
+      "options": [],
+      "answer": "减小",
+      "analysis": [
+        "k = −13/7 < 0，因此函数值随自变量增大而减小。"
+      ],
+      "sourceNote": "美篇填空第11题；教习网doc-15934590同题答案交叉核对。解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2024-public-12",
+      "paperId": "sh-2024-zhongkao-public",
+      "number": "12",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2024,
+      "type": "填空题",
+      "topics": [
+        "菱形",
+        "等腰三角形"
+      ],
+      "stem": "菱形 ABCD 中，∠ABC = 66°。求 ∠BAC。",
+      "options": [],
+      "answer": "57°",
+      "analysis": [
+        "AB = BC，故三角形ABC两底角相等，各为(180° − 66°)/2 = 57°。"
+      ],
+      "sourceNote": "美篇填空第12题；条件无需图形补充。教习网同题交叉核对，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2024-recalled-1",
+      "paperId": "sh-2024-gaokao-recalled",
+      "number": "1",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2024,
+      "type": "填空题",
+      "topics": [
+        "集合",
+        "补集"
+      ],
+      "stem": "全集U = {1, 2, 3, 4, 5}，A = {2, 4}。求A在U中的补集。",
+      "options": [],
+      "answer": "{1, 3, 5}",
+      "analysis": [
+        "从全集中去掉属于A的2和4，剩下的1、3、5组成补集。"
+      ],
+      "sourceNote": "教育在线网页首张试题图第1页第1题，图片标注回忆版；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2024-recalled-5",
+      "paperId": "sh-2024-gaokao-recalled",
+      "number": "5",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2024,
+      "type": "填空题",
+      "topics": [
+        "平面向量",
+        "向量平行"
+      ],
+      "stem": "向量a = (2, 5)与b = (6, k)平行，k为实数。求k。",
+      "options": [],
+      "answer": "15",
+      "analysis": [
+        "两个向量都非零，且第一坐标的倍数是6/2 = 3。",
+        "第二坐标也应为相同倍数，因此k = 3 × 5 = 15。"
+      ],
+      "sourceNote": "教育在线网页首张试题图第1页第5题，图片标注回忆版；已目视核对a的第二坐标为5，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2024-recalled-6",
+      "paperId": "sh-2024-gaokao-recalled",
+      "number": "6",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2024,
+      "type": "填空题",
+      "topics": [
+        "二项式定理",
+        "组合数"
+      ],
+      "stem": "(x + 1)ⁿ 展开后的所有系数之和为32。求x²项的系数。",
+      "options": [],
+      "answer": "10",
+      "analysis": [
+        "令x = 1可得系数和2ⁿ = 32，因此n = 5。",
+        "从5个因式中选2个提供x，共有5 × 4 / 2 = 10种选择。"
+      ],
+      "sourceNote": "教育在线网页首张试题图第1页第6题，图片标注回忆版；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2024-recalled-7",
+      "paperId": "sh-2024-gaokao-recalled",
+      "number": "7",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2024,
+      "type": "填空题",
+      "topics": [
+        "圆锥曲线",
+        "抛物线"
+      ],
+      "stem": "P在抛物线y² = 4x上，到准线的距离为9。求P到x轴的距离。",
+      "options": [],
+      "answer": "4√2",
+      "analysis": [
+        "准线为x = −1，而抛物线上x ≥ 0，因此x + 1 = 9，得到x = 8。",
+        "代回得y² = 32。到x轴的距离是|y| = √32 = 4√2。"
+      ],
+      "sourceNote": "教育在线网页首张试题图第1页第7题，图片标注回忆版；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2023-public-7",
+      "paperId": "sh-2023-zhongkao-public",
+      "number": "7",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2023,
+      "type": "填空题",
+      "topics": [
+        "因式分解",
+        "平方差公式"
+      ],
+      "stem": "将 x² − 9 写成因式的积。",
+      "options": [],
+      "answer": "(x − 3)(x + 3)",
+      "analysis": [
+        "9 = 3²，用平方差公式得到(x − 3)(x + 3)。"
+      ],
+      "sourceNote": "考试卷网页第7题及对应答案；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2023-public-8",
+      "paperId": "sh-2023-zhongkao-public",
+      "number": "8",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2023,
+      "type": "填空题",
+      "topics": [
+        "分式",
+        "分式化简"
+      ],
+      "stem": "化简 2/(1 − x) − 2x/(1 − x)，其中 x ≠ 1。",
+      "options": [],
+      "answer": "2",
+      "analysis": [
+        "同分母相减得2(1 − x)/(1 − x)，约去非零因式后为2。"
+      ],
+      "sourceNote": "考试卷网页第8题及对应答案；显式注明原式定义域，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2023-public-11",
+      "paperId": "sh-2023-zhongkao-public",
+      "number": "11",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2023,
+      "type": "填空题",
+      "topics": [
+        "一元二次方程",
+        "判别式"
+      ],
+      "stem": "一元二次方程 ax² + 6x + 1 = 0 没有实数根，a 应满足什么条件？",
+      "options": [],
+      "answer": "a > 9",
+      "analysis": [
+        "判别式36 − 4a须小于0，解得a > 9，也满足a ≠ 0。"
+      ],
+      "sourceNote": "考试卷网页第11题及对应答案；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2023-public-12",
+      "paperId": "sh-2023-zhongkao-public",
+      "number": "12",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2023,
+      "type": "填空题",
+      "topics": [
+        "概率",
+        "等可能事件"
+      ],
+      "stem": "不透明盒内有黑、白、红、绿球分别1、2、3、4个；除颜色外相同。随机取一球，取到绿球的概率是多少？",
+      "options": [],
+      "answer": "2/5",
+      "analysis": [
+        "10个球等可能被取到，4个是绿球，故概率为4/10 = 2/5。"
+      ],
+      "sourceNote": "考试卷网页第12题及对应答案；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2023-public-2",
+      "paperId": "sh-2023-gaokao-public",
+      "number": "2",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2023,
+      "type": "填空题",
+      "topics": [
+        "平面向量",
+        "数量积"
+      ],
+      "stem": "平面向量a = (−2, 3)，b = (1, 2)。求数量积a·b。",
+      "options": [],
+      "answer": "4",
+      "analysis": [
+        "按对应坐标相乘再相加：a·b = (−2) × 1 + 3 × 2 = 4。"
+      ],
+      "sourceNote": "公开转载PDF第7页（印刷第1页）第2题，与PDF第1页一致；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2023-public-3",
+      "paperId": "sh-2023-gaokao-public",
+      "number": "3",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2023,
+      "type": "填空题",
+      "topics": [
+        "数列",
+        "等比数列"
+      ],
+      "stem": "等比数列首项3、公比2，求前6项的和S₆。",
+      "options": [],
+      "answer": "189",
+      "analysis": [
+        "前6项为3、6、12、24、48、96。",
+        "相加得189；也可用求和式3 × (2⁶ − 1)/(2 − 1)。"
+      ],
+      "sourceNote": "公开转载PDF第7页（印刷第1页）第3题，与PDF第1页一致；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2023-public-4",
+      "paperId": "sh-2023-gaokao-public",
+      "number": "4",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2023,
+      "type": "填空题",
+      "topics": [
+        "三角函数",
+        "倍角公式"
+      ],
+      "stem": "角α满足tan α = 3，求tan(2α)。",
+      "options": [],
+      "answer": "−3/4",
+      "analysis": [
+        "利用tan(2α) = 2tan α / (1 − tan²α)。",
+        "代入得6/(1 − 9) = −3/4，分母不为0。"
+      ],
+      "sourceNote": "公开转载PDF第7页（印刷第1页）第4题，与PDF第1页一致；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2023-public-5",
+      "paperId": "sh-2023-gaokao-public",
+      "number": "5",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2023,
+      "type": "填空题",
+      "topics": [
+        "函数",
+        "分段函数",
+        "值域"
+      ],
+      "stem": "函数在x ≤ 0时取值1，在x > 0时取值2ˣ。它的值域是什么？",
+      "options": [],
+      "answer": "[1, +∞)",
+      "analysis": [
+        "第一段仅给出函数值1；第二段因x > 0，给出所有大于1的值。",
+        "合并两部分，得到包含端点1的区间[1, +∞)。"
+      ],
+      "sourceNote": "公开转载PDF第7页（印刷第1页）第5题，与PDF第1页一致；题意整理，已核对端点，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-recall-4",
+      "paperId": "sh-2022-zhongkao-recall",
+      "number": "4",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2022,
+      "type": "选择题",
+      "topics": [
+        "统计",
+        "方差"
+      ],
+      "stem": "把一组外卖餐费的每项都加上6元配送费，哪项统计量保持原值？",
+      "options": [
+        "A. 平均数",
+        "B. 中位数",
+        "C. 众数",
+        "D. 方差"
+      ],
+      "answer": "D. 方差",
+      "analysis": [
+        "各数据及平均数同时增加6，数据与平均数的差不变，所以方差不变。"
+      ],
+      "sourceNote": "回忆版第4题；另核对教习网doc-13338773。题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-recall-7",
+      "paperId": "sh-2022-zhongkao-recall",
+      "number": "7",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2022,
+      "type": "填空题",
+      "topics": [
+        "整式",
+        "合并同类项"
+      ],
+      "stem": "合并 3a − 2a。",
+      "options": [],
+      "answer": "a",
+      "analysis": [
+        "字母部分相同，系数相减：(3 − 2)a = a。"
+      ],
+      "sourceNote": "回忆版第7题；另核对教习网doc-13338773的题目及答案。题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-recall-8",
+      "paperId": "sh-2022-zhongkao-recall",
+      "number": "8",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2022,
+      "type": "填空题",
+      "topics": [
+        "函数",
+        "函数求值"
+      ],
+      "stem": "函数 f(x) = 3x 在 x = 1 时取什么值？",
+      "options": [],
+      "answer": "f(1) = 3",
+      "analysis": [
+        "把自变量替换为1：3 × 1 = 3。"
+      ],
+      "sourceNote": "回忆版第8题；另核对教习网doc-13338773。题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-recall-11",
+      "paperId": "sh-2022-zhongkao-recall",
+      "number": "11",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2022,
+      "type": "填空题",
+      "topics": [
+        "概率",
+        "等可能事件"
+      ],
+      "stem": "甲、乙、丙中随机抽取两人组成一组，抽到甲和乙的概率是多少？",
+      "options": [],
+      "answer": "1/3",
+      "analysis": [
+        "三种等可能组合为甲乙、甲丙、乙丙，其中一种符合条件。"
+      ],
+      "sourceNote": "回忆版第11题；据原页等可能抽组条件整理，答案独立验算。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-public-1",
+      "paperId": "sh-2022-gaokao-public",
+      "number": "1",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2022,
+      "type": "填空题",
+      "topics": [
+        "复数",
+        "共轭复数"
+      ],
+      "stem": "z = 1 + i，i² = −1。求 z 的共轭复数的2倍。",
+      "options": [],
+      "answer": "2 − 2i",
+      "analysis": [
+        "共轭保持实部不变，并将虚部变号，得到1 − i。",
+        "再乘2，结果为2 − 2i。"
+      ],
+      "sourceNote": "公开转载PDF第1页第1题；题意整理，已核对共轭符号及倍数2，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-public-2",
+      "paperId": "sh-2022-gaokao-public",
+      "number": "2",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2022,
+      "type": "填空题",
+      "topics": [
+        "圆锥曲线",
+        "双曲线"
+      ],
+      "stem": "求双曲线 x²/9 − y² = 1 的实轴长度。",
+      "options": [],
+      "answer": "6",
+      "analysis": [
+        "标准方程中半实轴长a满足a² = 9，故a = 3。",
+        "实轴连接两个顶点，其长度是2a = 6。"
+      ],
+      "sourceNote": "公开转载PDF第1页第2题；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-public-3",
+      "paperId": "sh-2022-gaokao-public",
+      "number": "3",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2022,
+      "type": "填空题",
+      "topics": [
+        "三角函数",
+        "周期性"
+      ],
+      "stem": "f(x) = cos²x − sin²x + 1。求它的最小正周期。",
+      "options": [],
+      "answer": "π",
+      "analysis": [
+        "由倍角恒等式，f(x) = cos(2x) + 1。",
+        "常数平移不改变周期，角频率为2，所以最小正周期为2π/2 = π。"
+      ],
+      "sourceNote": "公开转载PDF第1页第3题；原题问周期，本站明确按最小正周期整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-public-5",
+      "paperId": "sh-2022-gaokao-public",
+      "number": "5",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2022,
+      "type": "填空题",
+      "topics": [
+        "立体几何",
+        "圆柱"
+      ],
+      "stem": "圆柱高4，底面积9π。计算其侧面积。",
+      "options": [],
+      "answer": "24π",
+      "analysis": [
+        "设底面半径为r，πr² = 9π给出r = 3。",
+        "侧面展开为矩形：底面周长乘高，即2π × 3 × 4 = 24π。"
+      ],
+      "sourceNote": "公开转载PDF第1页第5题；题意整理，所求为侧面积而非表面积，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-public-7",
+      "paperId": "sh-2022-gaokao-public",
+      "number": "7",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2022,
+      "type": "填空题",
+      "topics": [
+        "二项式定理",
+        "组合数"
+      ],
+      "stem": "正整数n使 (3 + x)ⁿ 的展开式中，x²的系数等于常数项的5倍。求n。",
+      "options": [],
+      "answer": "10",
+      "analysis": [
+        "常数项为3ⁿ，x²的系数为[n(n − 1)/2] × 3ⁿ⁻²。",
+        "两者比值为n(n − 1)/18 = 5，解得n = 10或−9；取正整数10。"
+      ],
+      "sourceNote": "公开转载PDF第1页第7题；题意整理，已核对x²及5倍关系，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-selection-kmath-1",
+      "paperId": "sh-2022-selection-kmath",
+      "number": "网页填空题·第1项",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2022,
+      "type": "填空题",
+      "topics": [
+        "数论",
+        "质因数分解",
+        "整数指数"
+      ],
+      "stem": "整数n取哪些值时，16000 × (2/5)ⁿ是正整数？共有多少个这样的n？",
+      "options": [],
+      "answer": "−7 ≤ n ≤ 3，且n为整数；共11个。",
+      "analysis": [
+        "16000 = 2⁷ × 5³，所以原式 = 2⁽⁷⁺ⁿ⁾ × 5⁽³⁻ⁿ⁾。",
+        "2与5为不同的质数，要得到整数，两个指数均须非负，即n ≥ −7且n ≤ 3。",
+        "整数个数为3 − (−7) + 1 = 11，注意n可以为负数。"
+      ],
+      "sourceNote": "KMath公开网页填空题第1项；原题问个数，补列取值便于复核。仅核验页面数学条件与答案，考试身份未独立确认。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-selection-kmath-2",
+      "paperId": "sh-2022-selection-kmath",
+      "number": "网页填空题·第2项",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2022,
+      "type": "判断题",
+      "topics": [
+        "函数",
+        "恒成立",
+        "二次函数"
+      ],
+      "stem": "定义：若区间内始终有|f(x) − g(x)| ≤ 1，则两函数在该区间为“逼近函数”。判断三组是否都满足：①−x/2与x/2，x∈[−1,1]；②5x与x²+5，x∈[3,4]；③x²−1与2x²−x，x∈[0,1]。",
+      "options": [],
+      "answer": "①②③都满足。",
+      "analysis": [
+        "①两函数的差的绝对值为|x|，在[−1,1]上不超过1。",
+        "②考虑h(x)=x²−5x+5=(x−2.5)²−1.25，在[3,4]上从−1单调增到1，所以|h(x)|≤1。",
+        "③两函数的差的绝对值为x²−x+1=(x−0.5)²+0.75，在[0,1]上取值为[0.75,1]。"
+      ],
+      "sourceNote": "KMath公开网页填空题第2项；将纵向两点距离改写为等价的函数差绝对值，条件不变；独立验算，考试身份未确认。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2022-selection-kmath-3",
+      "paperId": "sh-2022-selection-kmath",
+      "number": "网页填空题·第3项",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2022,
+      "type": "填空题",
+      "topics": [
+        "因式分解",
+        "一元二次方程",
+        "等腰三角形"
+      ],
+      "stem": "方程x³ − 7x² + (10+k)x − 2k = 0的三个根可作等腰三角形的三边长，求实数k。",
+      "options": [],
+      "answer": "k = 6 或 k = 25/4。",
+      "analysis": [
+        "原式分解为(x−2)(x²−5x+k)=0，因此一根为2，另两根之和为5、积为k。",
+        "若二次因式的两根相等，它们均为5/2，得k=25/4，边长2、5/2、5/2满足三角形不等式。",
+        "若二次因式的一根等于2，则另一根为3，得k=6；边长2、2、3也能组成三角形。等腰要求至少两根相等，上述情况已穷尽。"
+      ],
+      "sourceNote": "KMath公开网页填空题第3项；页面条件完整，无图。独立核对重根分类和三角形条件；考试身份未确认。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2017-1",
+      "paperId": "sh-2017-gaokao",
+      "number": "1",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2017,
+      "type": "填空题",
+      "topics": [
+        "集合",
+        "交集"
+      ],
+      "stem": "对集合 A = {1, 2, 3, 4}、B = {3, 4, 5}，求 A ∩ B。",
+      "options": [],
+      "answer": "{3, 4}",
+      "analysis": [
+        "交集只保留同时属于两个集合的元素。",
+        "3和4同时出现，1、2只在A中，5只在B中，所以交集为{3, 4}。"
+      ],
+      "sourceNote": "公开转载PDF第1页第1题，参考答案第7页；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2017-3",
+      "paperId": "sh-2017-gaokao",
+      "number": "3",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2017,
+      "type": "填空题",
+      "topics": [
+        "不等式",
+        "分式不等式"
+      ],
+      "stem": "在实数范围内解不等式 (x − 1)/x > 1。",
+      "options": [],
+      "answer": "(−∞, 0)",
+      "analysis": [
+        "先注意x ≠ 0。移项得(x − 1)/x − 1 > 0，即−1/x > 0。",
+        "分子为负数，分式为正时分母必须为负数，所以x < 0。"
+      ],
+      "sourceNote": "公开转载PDF第1页第3题，参考答案第7页；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2017-4",
+      "paperId": "sh-2017-gaokao",
+      "number": "4",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2017,
+      "type": "填空题",
+      "topics": [
+        "立体几何",
+        "球"
+      ],
+      "stem": "一个球的体积为36π，求其主视图的面积。",
+      "options": [],
+      "answer": "9π",
+      "analysis": [
+        "由球体积公式(4/3)πr³ = 36π，得到r³ = 27，因此r = 3。",
+        "球的主视图为半径3的圆，面积是πr² = 9π。"
+      ],
+      "sourceNote": "公开转载PDF第1页第4题，参考答案第7页；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2017-5",
+      "paperId": "sh-2017-gaokao",
+      "number": "5",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2017,
+      "type": "填空题",
+      "topics": [
+        "复数",
+        "复数的模"
+      ],
+      "stem": "z 为复数，且 z + 3/z = 0。求 |z|。",
+      "options": [],
+      "answer": "√3",
+      "analysis": [
+        "题中分母要求z ≠ 0。两边同乘z，得z² + 3 = 0。",
+        "z = ±√3 i，这两个复数的模都为√3。"
+      ],
+      "sourceNote": "公开转载PDF第1页第5题，参考答案第7页；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2015-9",
+      "paperId": "sh-2015-zhongkao",
+      "number": "9",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2015,
+      "type": "填空题",
+      "topics": [
+        "分式",
+        "有意义的条件"
+      ],
+      "stem": "要使分式 2x/(x + 3) 有意义，实数 x 应满足什么条件？",
+      "options": [],
+      "answer": "x ≠ −3",
+      "analysis": [
+        "分式有意义的条件是分母不能等于0。",
+        "由x + 3 ≠ 0，得到x ≠ −3；分子允许为0。"
+      ],
+      "sourceNote": "新东方转载PDF第1页第9题、参考答案第7页；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2015-10",
+      "paperId": "sh-2015-zhongkao",
+      "number": "10",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2015,
+      "type": "填空题",
+      "topics": [
+        "一元二次方程",
+        "判别式"
+      ],
+      "stem": "若方程 x² + 4x − m = 0 没有实数解，求实数 m 的取值范围。",
+      "options": [],
+      "answer": "m < −4",
+      "analysis": [
+        "二次项系数为1，判别式Δ = 4² − 4 × 1 × (−m) = 16 + 4m。",
+        "没有实数解要求Δ < 0，所以16 + 4m < 0，即m < −4。"
+      ],
+      "sourceNote": "新东方转载PDF第1页第10题、参考答案第7页；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2015-11",
+      "paperId": "sh-2015-zhongkao",
+      "number": "11",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": 2015,
+      "type": "填空题",
+      "topics": [
+        "一次函数",
+        "函数求值"
+      ],
+      "stem": "摄氏温度 x 与华氏温度 y 的换算式为 y = (9/5)x + 32。25°C 对应多少 °F？",
+      "options": [],
+      "answer": "77°F",
+      "analysis": [
+        "将x = 25代入换算式：y = (9/5) × 25 + 32。",
+        "先算(9/5) × 25 = 45，再加32，得到77°F。"
+      ],
+      "sourceNote": "新东方转载PDF第1页第11题、参考答案第8页；题意整理，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "cn-2015-junior-g8-a-1",
+      "paperId": "cn-2015-junior-math-g8-a",
+      "number": "第一试A·选择1",
+      "stage": "初中",
+      "grade": "八年级",
+      "year": 2015,
+      "type": "选择题",
+      "topics": [
+        "初联",
+        "配方",
+        "非负数"
+      ],
+      "stem": "实数满足 x² + y² + 2z² − xy − 2yz − 2x + 2 = 0。求 x + y + z。",
+      "options": [
+        "A. 3",
+        "B. 4",
+        "C. 5",
+        "D. 6"
+      ],
+      "answer": "C. 5",
+      "analysis": [
+        "原式的2倍是(x − y)² + (x − 2)² + (y − 2z)²，故x = y = 2，z = 1。"
+      ],
+      "sourceNote": "家长帮转载PDF第1页，第一试A选择1；已目视核对，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "cn-2015-junior-g8-a-2",
+      "paperId": "cn-2015-junior-math-g8-a",
+      "number": "第一试A·选择2",
+      "stage": "初中",
+      "grade": "八年级",
+      "year": 2015,
+      "type": "选择题",
+      "topics": [
+        "初联",
+        "分式化简",
+        "平方差公式"
+      ],
+      "stem": "实数 a + b + c = 3，a² + b² + c² = 4。求 (a² + b²)/(2 − c) + (b² + c²)/(2 − a) + (c² + a²)/(2 − b)。",
+      "options": [
+        "A. 9",
+        "B. 6",
+        "C. 3",
+        "D. 0"
+      ],
+      "answer": "A. 9",
+      "analysis": [
+        "若c = 2，则a² + b² = 0，推出a = b = 0，与a + b + c = 3矛盾。所以2 − c非零；其余两个分母同理。",
+        "第一项为(4 − c²)/(2 − c) = 2 + c；其余类似，和为6 + a + b + c = 9。"
+      ],
+      "sourceNote": "家长帮转载PDF第1页，第一试A选择2；已目视核对，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "cn-2015-junior-g8-a-4",
+      "paperId": "cn-2015-junior-math-g8-a",
+      "number": "第一试A·选择4",
+      "stage": "初中",
+      "grade": "八年级",
+      "year": 2015,
+      "type": "选择题",
+      "topics": [
+        "初联",
+        "分类计数",
+        "三角形三边关系"
+      ],
+      "stem": "整数边长、周长24的三角形有多少种？边长排列不同视为同一种。",
+      "options": [
+        "A. 11",
+        "B. 12",
+        "C. 17",
+        "D. 18"
+      ],
+      "answer": "B. 12",
+      "analysis": [
+        "最大边只能取8、9、10、11；将另两边由小到大排列，分别有1、2、4、5种，合计12。"
+      ],
+      "sourceNote": "家长帮转载PDF第1页题目、第2页续解，第一试A选择4；独立枚举验算。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "cn-2015-junior-g8-a-5",
+      "paperId": "cn-2015-junior-math-g8-a",
+      "number": "第一试A·选择5",
+      "stage": "初中",
+      "grade": "八年级",
+      "year": 2015,
+      "type": "选择题",
+      "topics": [
+        "初联",
+        "裂项求和",
+        "二次根式"
+      ],
+      "stem": "令 A 为 √(1 + 1/n² + 1/(n + 1)²) 在 n = 1, 2, …, 2014 时的总和。求不超过 A 的最大整数。",
+      "options": [
+        "A. 2017",
+        "B. 2016",
+        "C. 2015",
+        "D. 2014"
+      ],
+      "answer": "D. 2014",
+      "analysis": [
+        "每项等于1 + 1/n − 1/(n + 1)。相加得A = 2015 − 1/2015，取整数部分为2014。"
+      ],
+      "sourceNote": "家长帮转载PDF第2页，第一试A选择5；已目视核对，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2008-science-1",
+      "paperId": "sh-2008-gaokao-science",
+      "number": "1",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2008,
+      "type": "填空题",
+      "topics": [
+        "不等式",
+        "绝对值"
+      ],
+      "stem": "求 |x − 1| < 1 的实数解集。",
+      "options": [],
+      "answer": "(0, 2)",
+      "analysis": [
+        "|x − 1| < 1 等价于 −1 < x − 1 < 1。",
+        "三部分同时加1，得到0 < x < 2。两端均不取到，因此写为开区间(0, 2)。"
+      ],
+      "sourceNote": "官网试题第1张图第1题；答案第6张图。题意整理，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2008-science-2",
+      "paperId": "sh-2008-gaokao-science",
+      "number": "2",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2008,
+      "type": "填空题",
+      "topics": [
+        "集合",
+        "交集"
+      ],
+      "stem": "A = {x | x ≤ 2}，B = {x | x ≥ a}。若 A ∩ B = {2}，求 a。",
+      "options": [],
+      "answer": "a = 2",
+      "analysis": [
+        "2必须属于B，因此a ≤ 2。",
+        "若a < 2，区间[a, 2]内不止有2一个元素；要使交集恰好为{2}，只能a = 2。"
+      ],
+      "sourceNote": "官网试题第1张图第2题；答案第6张图。题意整理，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-2008-science-3",
+      "paperId": "sh-2008-gaokao-science",
+      "number": "3",
+      "stage": "高中",
+      "grade": "高三",
+      "year": 2008,
+      "type": "填空题",
+      "topics": [
+        "复数"
+      ],
+      "stem": "复数 z 满足 z = i(2 − z)，其中 i² = −1。求 z。",
+      "options": [],
+      "answer": "z = 1 + i",
+      "analysis": [
+        "展开并移项：z = 2i − iz，所以(1 + i)z = 2i。",
+        "z = 2i/(1 + i) = 2i(1 − i)/2 = 1 + i。"
+      ],
+      "sourceNote": "官网试题第1张图第3题；答案第6张图。题意整理，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-g3-3-2",
+      "paperId": "ln-2006-g3",
+      "number": "三、递等式计算·第2题",
+      "stage": "小学",
+      "grade": "三年级",
+      "year": 2006,
+      "type": "计算题",
+      "topics": [
+        "整数运算",
+        "乘法分配律"
+      ],
+      "stem": "计算 12 × 83 + 8 × 83，并尽量使用简便方法。",
+      "options": [],
+      "answer": "1660",
+      "analysis": [
+        "两项都含有因数83，将它提取出来：12 × 83 + 8 × 83 = (12 + 8) × 83。",
+        "20 × 83 = 1660。"
+      ],
+      "sourceNote": "原卷第三大题第2个算式；题意整理，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-g3-4-2",
+      "paperId": "ln-2006-g3",
+      "number": "四、填空·第2题",
+      "stage": "小学",
+      "grade": "三年级",
+      "year": 2006,
+      "type": "填空题",
+      "topics": [
+        "有余数除法"
+      ],
+      "stem": "一次整数除法的商为25、余数为4。除数最小可以是多少？此时被除数是多少？",
+      "options": [],
+      "answer": "除数最小为5，被除数为129。",
+      "analysis": [
+        "余数必须小于除数，所以最小正整数除数是5。",
+        "被除数 = 除数 × 商 + 余数 = 5 × 25 + 4 = 129。"
+      ],
+      "sourceNote": "原卷第四大题第2题；题意整理，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-g4-1-6-5",
+      "paperId": "ln-2006-g4",
+      "number": "一、6 应用题·第5题",
+      "stage": "小学",
+      "grade": "四年级",
+      "year": 2006,
+      "type": "解答题",
+      "topics": [
+        "行程问题",
+        "数量关系"
+      ],
+      "stem": "小明以每分钟60米的速度从家走到学校，需要15分钟。同一路程改为每分钟75米，需要几分钟？",
+      "options": [],
+      "answer": "12分钟",
+      "analysis": [
+        "先求家到学校的路程：60 × 15 = 900（米）。",
+        "路程不变，新用时为900 ÷ 75 = 12（分钟）。"
+      ],
+      "sourceNote": "原卷第一大题“6、应用题”第5题；题意整理，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-g5-1-2-1",
+      "paperId": "ln-2006-g5",
+      "number": "一、2 解方程·第1题",
+      "stage": "小学",
+      "grade": "五年级",
+      "year": 2006,
+      "type": "解答题",
+      "topics": [
+        "简易方程",
+        "小数运算"
+      ],
+      "stem": "求方程 5x − 4.9x = 0.31 的解。",
+      "options": [],
+      "answer": "x = 3.1",
+      "analysis": [
+        "合并含x的项：(5 − 4.9)x = 0.31，即0.1x = 0.31。",
+        "两边同除以0.1，得到x = 3.1。代回：15.5 − 15.19 = 0.31。"
+      ],
+      "sourceNote": "原卷第一大题“2、解方程”第1题；年级依据历史原卷，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-g5-1-3-2",
+      "paperId": "ln-2006-g5",
+      "number": "一、3 递等式计算·第2题",
+      "stage": "小学",
+      "grade": "五年级",
+      "year": 2006,
+      "type": "计算题",
+      "topics": [
+        "小数运算",
+        "乘法分配律"
+      ],
+      "stem": "简便计算：5.7 × 1.2 + 4.3 × 1.2。",
+      "options": [],
+      "answer": "12",
+      "analysis": [
+        "用乘法分配律合并：(5.7 + 4.3) × 1.2。",
+        "5.7 + 4.3 = 10，所以结果为10 × 1.2 = 12。"
+      ],
+      "sourceNote": "原卷第一大题“3、递等式计算”第2题；解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-mid-g3-3-1",
+      "paperId": "ln-2006-mid-g3",
+      "number": "三、递等式计算·第1式",
+      "stage": "小学",
+      "grade": "三年级",
+      "year": 2006,
+      "type": "计算题",
+      "topics": [
+        "整数运算",
+        "加法交换律",
+        "加法结合律"
+      ],
+      "stem": "简便计算：267 + 1386 + 233。",
+      "options": [],
+      "answer": "1886",
+      "analysis": [
+        "先将267与233相加，得到整百数500。",
+        "所以原式 = (267 + 233) + 1386 = 500 + 1386 = 1886。"
+      ],
+      "sourceNote": "学校原网页第三大题第1个算式；保留数值与运算，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-mid-g3-3-3",
+      "paperId": "ln-2006-mid-g3",
+      "number": "三、递等式计算·第3式",
+      "stage": "小学",
+      "grade": "三年级",
+      "year": 2006,
+      "type": "计算题",
+      "topics": [
+        "整数运算",
+        "乘法分配律"
+      ],
+      "stem": "计算：12 × 9 + 11 × 12。",
+      "options": [],
+      "answer": "240",
+      "analysis": [
+        "把第二项写成12 × 11，两项都有因数12。",
+        "原式 = 12 × (9 + 11) = 12 × 20 = 240。"
+      ],
+      "sourceNote": "学校原网页第三大题第3个算式，按网页从左到右逐行计；解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-mid-g3-7-2",
+      "paperId": "ln-2006-mid-g3",
+      "number": "七、选择·第2题",
+      "stage": "小学",
+      "grade": "三年级",
+      "year": 2006,
+      "type": "填空题",
+      "topics": [
+        "有余数除法"
+      ],
+      "stem": "某整数除以5，商58、余3。求这个被除数。",
+      "options": [],
+      "answer": "293",
+      "analysis": [
+        "被除数 = 除数 × 商 + 余数。",
+        "5 × 58 + 3 = 293；验算293 − 290 = 3，且3 < 5。"
+      ],
+      "sourceNote": "学校原网页第七大题第2题；原为选择题，此处按同一数学条件整理为填空题；解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-mid-g3-8-5",
+      "paperId": "ln-2006-mid-g3",
+      "number": "八、应用·原题号5",
+      "stage": "小学",
+      "grade": "三年级",
+      "year": 2006,
+      "type": "解答题",
+      "topics": [
+        "有余数除法",
+        "进一法"
+      ],
+      "stem": "乘车人员有男生25人、女生23人和教师2人。每辆马车可乘8人，至少需要几辆？",
+      "options": [],
+      "answer": "7辆",
+      "analysis": [
+        "总人数为25 + 23 + 2 = 50。",
+        "50 ÷ 8 = 6余2。6辆只能载48人，剩下2人还需1辆，因此至少7辆。"
+      ],
+      "sourceNote": "学校原网页第八大题题号5；原网页在第3题后直接标5，保留该编号；题意简述，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-mid-g4-3-2",
+      "paperId": "ln-2006-mid-g4",
+      "number": "三、递等式计算·第2式",
+      "stage": "小学",
+      "grade": "四年级",
+      "year": 2006,
+      "type": "计算题",
+      "topics": [
+        "整数运算",
+        "乘法结合律"
+      ],
+      "stem": "简便计算：125 × 32 × 25。",
+      "options": [],
+      "answer": "100000",
+      "analysis": [
+        "将32分成8 × 4，与125、25分别配对。",
+        "原式 = (125 × 8) × (4 × 25) = 1000 × 100 = 100000。"
+      ],
+      "sourceNote": "学校原网页第三大题第2个算式；保留数值与运算，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-mid-g4-3-3",
+      "paperId": "ln-2006-mid-g4",
+      "number": "三、递等式计算·第3式",
+      "stage": "小学",
+      "grade": "四年级",
+      "year": 2006,
+      "type": "计算题",
+      "topics": [
+        "整数运算",
+        "乘法分配律"
+      ],
+      "stem": "计算：213 × 35 + 213 × 65。",
+      "options": [],
+      "answer": "21300",
+      "analysis": [
+        "两项有相同因数213，可先把35与65相加。",
+        "原式 = 213 × (35 + 65) = 213 × 100 = 21300。"
+      ],
+      "sourceNote": "学校原网页第三大题第3个算式；保留数值与运算，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-mid-g4-5-2",
+      "paperId": "ln-2006-mid-g4",
+      "number": "五、应用题·第2题",
+      "stage": "小学",
+      "grade": "四年级",
+      "year": 2006,
+      "type": "解答题",
+      "topics": [
+        "倍数关系",
+        "数量关系"
+      ],
+      "stem": "植树活动中，五年级种68棵，是四年级的2倍；三年级种的数量是四年级的一半。三年级种了多少棵？",
+      "options": [],
+      "answer": "17棵",
+      "analysis": [
+        "先由五年级的数量求四年级：68 ÷ 2 = 34（棵）。",
+        "再取四年级的一半：34 ÷ 2 = 17（棵）。"
+      ],
+      "sourceNote": "学校原网页第五大题第2题；保留三个年级的倍数关系，题意简述，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "ln-2006-mid-g4-7-2",
+      "paperId": "ln-2006-mid-g4",
+      "number": "七、选择·第2题",
+      "stage": "小学",
+      "grade": "四年级",
+      "year": 2006,
+      "type": "填空题",
+      "topics": [
+        "有余数除法"
+      ],
+      "stem": "某整数除以49，商为51。当余数达到最大值时，被除数是多少？",
+      "options": [],
+      "answer": "2547",
+      "analysis": [
+        "余数应为不小于0且小于49的整数，最大为48。",
+        "被除数 = 49 × 51 + 48 = 2499 + 48 = 2547。"
+      ],
+      "sourceNote": "学校原网页第七大题第2题；原为选择题，此处整理为同条件填空题；解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "xh-2023-meeting-intro",
+      "paperId": "xh-2023-meeting",
+      "number": "第一节·引入情境",
+      "stage": "小学",
+      "grade": "五年级",
+      "year": null,
+      "type": "解答题",
+      "topics": [
+        "行程问题",
+        "相遇问题"
+      ],
+      "stem": "按题设，沪宁两地相距270千米。轿车与客车同时从两端相向行驶，速度分别为100和80千米/时，几小时后相遇？",
+      "options": [],
+      "answer": "1.5小时",
+      "analysis": [
+        "相向行驶时，两车每小时共同缩短100 + 80 = 180（千米）的间距。",
+        "相遇时间 = 270 ÷ 180 = 1.5（小时）。"
+      ],
+      "sourceNote": "文章第一节“创设生活情境”中的引入例题；里程采用题设，不代表实时交通里程；解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "xh-2023-meeting-1",
+      "paperId": "xh-2023-meeting",
+      "number": "第二节·问题①",
+      "stage": "小学",
+      "grade": "五年级",
+      "year": null,
+      "type": "解答题",
+      "topics": [
+        "行程问题",
+        "相遇问题"
+      ],
+      "stem": "题设沪甬两地相距296千米。两车分别以108和92千米/时同时从两端相向出发，求相遇时间。",
+      "options": [],
+      "answer": "1.48小时",
+      "analysis": [
+        "速度和为108 + 92 = 200（千米/时）。",
+        "相遇时间 = 296 ÷ 200 = 1.48（小时）。"
+      ],
+      "sourceNote": "文章第二节问题①；“同时”依据该节与问题②的出发时间对比补明；数值与方向未改，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "xh-2023-meeting-2",
+      "paperId": "xh-2023-meeting",
+      "number": "第二节·问题②",
+      "stage": "小学",
+      "grade": "五年级",
+      "year": null,
+      "type": "解答题",
+      "topics": [
+        "行程问题",
+        "分段行程"
+      ],
+      "stem": "相距296千米的两端各有一车：轿车速度108千米/时，客车92千米/时。轿车先走56千米，客车才从另一端出发，两车持续相向行驶。客车出发后多久相遇？",
+      "options": [],
+      "answer": "1.2小时",
+      "analysis": [
+        "后车开始行驶时，两车还相距296 − 56 = 240（千米）。",
+        "再共同缩短这段间距，用时240 ÷ (108 + 92) = 1.2（小时）。"
+      ],
+      "sourceNote": "文章第二节问题②，前车对应原题轿车；原文方程56 + 108x + 92x = 296可交叉核验；解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "xh-2023-meeting-3",
+      "paperId": "xh-2023-meeting",
+      "number": "第三节·问题③",
+      "stage": "小学",
+      "grade": "五年级",
+      "year": null,
+      "type": "解答题",
+      "topics": [
+        "行程问题",
+        "分段行程",
+        "列方程"
+      ],
+      "stem": "两车同时从相距296千米的两端相向出发，1.75小时后相遇。客车一直以92千米/时行驶，轿车途中停了0.5小时。求轿车行驶时的平均速度。",
+      "options": [],
+      "answer": "108千米/时",
+      "analysis": [
+        "客车行驶92 × 1.75 = 161（千米），所以轿车行驶296 − 161 = 135（千米）。",
+        "轿车实际行驶时间为1.75 − 0.5 = 1.25（小时），行驶时平均速度为135 ÷ 1.25 = 108（千米/时）。"
+      ],
+      "sourceNote": "文章第三节问题③；明确速度分母使用实际行驶时间，与原文关于1.25小时的解释一致；解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "xh-2026-geometry-area",
+      "paperId": "xh-2026-geometry-homework",
+      "number": "三（二）2·知识联结任务",
+      "stage": "小学",
+      "grade": "五年级",
+      "year": null,
+      "type": "填空题",
+      "topics": [
+        "平行四边形",
+        "面积公式",
+        "用字母表示数"
+      ],
+      "stem": "用a表示平行四边形的底、h表示这条底对应的高、S表示面积，写出三者的等式。",
+      "options": [],
+      "answer": "S = a × h",
+      "analysis": [
+        "平行四边形可以通过沿高剪拼转化为等底等高的长方形，面积保持不变。",
+        "长方形面积为底乘高，因此S = a × h；底与高必须对应。"
+      ],
+      "sourceNote": "文章第三部分（二）2“跨单元横向贯通”的知识联结任务；原文无统一题号，按段落定位；解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "xh-2026-geometry-inverse",
+      "paperId": "xh-2026-geometry-homework",
+      "number": "三（二）2·综合运用任务",
+      "stage": "小学",
+      "grade": "五年级",
+      "year": null,
+      "type": "解答题",
+      "topics": [
+        "平行四边形",
+        "面积公式",
+        "简易方程"
+      ],
+      "stem": "平行四边形面积为S，底和对应高分别为a、h。已知S与a怎样求h？已知S与h怎样求a？",
+      "options": [],
+      "answer": "h = S ÷ a；a = S ÷ h",
+      "analysis": [
+        "由S = a × h，等式两边除以a，得到h = S ÷ a。",
+        "同理，两边除以h，得到a = S ÷ h。这里图形不退化，底、高均大于0。"
+      ],
+      "sourceNote": "文章第三部分（二）2的综合运用任务；保留原文两个求未知量的问题，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "xh-2026-geometry-brace",
+      "paperId": "xh-2026-geometry-homework",
+      "number": "三（三）1·问题解释②",
+      "stage": "小学",
+      "grade": "五年级",
+      "year": null,
+      "type": "解答题",
+      "topics": [
+        "三角形",
+        "图形的稳定性"
+      ],
+      "stem": "安装长方形窗框时，在对角方向固定一根木条、把框架分成三角形，为什么有助于加固？",
+      "options": [],
+      "answer": "利用三角形的稳定性，限制窗框歪斜变形。",
+      "analysis": [
+        "四边框的边长即使不变，连接处仍可能转动，使长方形歪成平行四边形。",
+        "固定对角木条后，框架被分成边长确定的三角形；三角形的形状随三边确定，因此更稳定。"
+      ],
+      "sourceNote": "文章第三部分（三）1“生活中的几何”任务②；以文字完整表述加固情境，无需附图，解析独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-mh-smk-preview-3",
+      "paperId": "sh-mh-smk-public-preview",
+      "number": "3",
+      "stage": "小学",
+      "grade": "小升初",
+      "year": null,
+      "type": "解答题",
+      "topics": [
+        "小升初SMK",
+        "盈亏问题",
+        "最优化"
+      ],
+      "stem": "春游若租若干辆45座车，会有15人无座；换成同样辆数的60座车，恰有一辆空着。45座、60座车的租金分别是220元、300元。求总人数及能坐下所有人的最便宜租车组合。",
+      "options": [],
+      "answer": "240人；4辆45座车加1辆60座车，共1180元。",
+      "analysis": [
+        "设原租车数为n，则45n + 15 = 60(n − 1)，得n = 5、人数240。",
+        "60座车分别取0、1、2、3、4辆时，最低总价依次为1320、1180、1260、1340、1200元；更多大车更贵，故取4小1大。"
+      ],
+      "sourceNote": "公开预览第1页第3题；原选择题改为同条件解答题。题意整理、独立验算；网传身份未获官方证实。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-mh-smk-preview-6-1",
+      "paperId": "sh-mh-smk-public-preview",
+      "number": "6（1）",
+      "stage": "小学",
+      "grade": "小升初",
+      "year": null,
+      "type": "计算题",
+      "topics": [
+        "小升初SMK",
+        "分数运算"
+      ],
+      "stem": "求 1/30 + (3/4 − 2/5) × 8/21 的值。",
+      "options": [],
+      "answer": "1/6",
+      "analysis": [
+        "括号内为7/20，乘8/21得2/15；再加1/30，结果为5/30 = 1/6。"
+      ],
+      "sourceNote": "公开预览第1页第6（1）题；保留数学表达，解析独立编写。网传身份未获官方证实。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sh-mh-smk-preview-6-2",
+      "paperId": "sh-mh-smk-public-preview",
+      "number": "6（2）",
+      "stage": "小学",
+      "grade": "小升初",
+      "year": null,
+      "type": "计算题",
+      "topics": [
+        "小升初SMK",
+        "分数运算",
+        "裂项求和"
+      ],
+      "stem": "计算分数和 1/4 + 1/28 + 1/70 + 1/130 + 1/208。",
+      "options": [],
+      "answer": "5/16",
+      "analysis": [
+        "分母依次为1×4、4×7、7×10、10×13、13×16。用1/[a(a+3)] = (1/a − 1/(a+3))/3裂项，和为(1 − 1/16)/3 = 5/16。"
+      ],
+      "sourceNote": "公开预览第1页第6（2）题；保留数学表达，解析独立编写。网传身份未获官方证实。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+        "status": "passed",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "sourced-r4-money-584",
+      "paperId": "r4-ln-money-lesson",
+      "number": "新授2（1）香蕉",
+      "stage": "小学",
+      "grade": "年级未标",
+      "year": null,
+      "type": "填空题",
+      "topics": [
+        "人民币",
+        "小数意义"
+      ],
+      "stem": "把5元8角4分写成以元为单位的小数。",
+      "options": [],
+      "answer": "5.84元",
+      "analysis": [
+        "8角＝0.8元，4分＝0.04元。",
+        "5＋0.8＋0.04＝5.84（元）；元、角、分分别对应个位、十分位、百分位。"
+      ],
+      "sourceNote": "网页“2、用小数表示价格”（1）香蕉标价；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "按100分＝1元换算，584分÷100＝5.84元",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25248",
+      "addedBatch": "2026-12-09-r4"
+    },
+    {
+      "id": "sourced-r4-money-308",
+      "paperId": "r4-ln-money-lesson",
+      "number": "新授2（1）橘子",
+      "stage": "小学",
+      "grade": "年级未标",
+      "year": null,
+      "type": "填空题",
+      "topics": [
+        "人民币",
+        "小数意义"
+      ],
+      "stem": "以元为单位，用小数表示3元零8分。",
+      "options": [],
+      "answer": "3.08元",
+      "analysis": [
+        "8分＝0.08元。",
+        "没有整角，十分位用0占位，故为3.08元。"
+      ],
+      "sourceNote": "网页“2、用小数表示价格”（1）橘子标价；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "独立换算308分＝3.08元，核对角位补0",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25248",
+      "addedBatch": "2026-12-09-r4"
+    },
+    {
+      "id": "sourced-r4-money-065",
+      "paperId": "r4-ln-money-lesson",
+      "number": "新授2（2）",
+      "stage": "小学",
+      "grade": "年级未标",
+      "year": null,
+      "type": "填空题",
+      "topics": [
+        "人民币",
+        "小数意义"
+      ],
+      "stem": "一块橡皮标价6角5分，换算成多少元？",
+      "options": [],
+      "answer": "0.65元",
+      "analysis": [
+        "6角5分＝65分。",
+        "65÷100＝0.65（元）；金额不足1元，个位写0。"
+      ],
+      "sourceNote": "网页“2、用小数表示价格”（2）橡皮；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "独立换算65分÷100＝0.65元",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25248",
+      "addedBatch": "2026-12-09-r4"
+    },
+    {
+      "id": "sourced-r4-money-read",
+      "paperId": "r4-ln-money-lesson",
+      "number": "新授1（3）8.14元",
+      "stage": "小学",
+      "grade": "年级未标",
+      "year": null,
+      "type": "填空题",
+      "topics": [
+        "小数读法",
+        "人民币"
+      ],
+      "stem": "请写出8.14元的小数读法。",
+      "options": [],
+      "answer": "八点一四元",
+      "analysis": [
+        "整数部分8读“八”。",
+        "小数点读“点”，小数部分按顺序逐位读“一四”，合起来是“八点一四元”。"
+      ],
+      "sourceNote": "网页“1、读出标价，知道含义”（3）首个数；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "按小数逐位读法核对，不把小数部分读成十四",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25248",
+      "addedBatch": "2026-12-09-r4"
+    },
+    {
+      "id": "sourced-r4-similar-side",
+      "paperId": "r4-xh-2014-similarity",
+      "number": "阶段练习1 第8题",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": null,
+      "type": "填空题",
+      "topics": [
+        "相似多边形",
+        "相似比"
+      ],
+      "stem": "四边形ABCD与EFGH相似，顶点按所写顺序对应。AB∶EF＝1∶2，CD＝3，求GH。",
+      "options": [],
+      "answer": "6",
+      "analysis": [
+        "对应边之比相同，CD∶GH＝AB∶EF＝1∶2。",
+        "3/GH＝1/2，得GH＝6。"
+      ],
+      "sourceNote": "PDF第12页（印刷第11页）阶段练习1第8题；第13页答案8；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "独立使用对应边比例求解，并核对原刊答案6",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/xhedu/201478.pdf#page=12",
+      "addedBatch": "2026-12-09-r4"
+    },
+    {
+      "id": "sourced-r4-similar-perimeter",
+      "paperId": "r4-xh-2014-similarity",
+      "number": "阶段练习1 第9题",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": null,
+      "type": "填空题",
+      "topics": [
+        "相似多边形",
+        "周长比"
+      ],
+      "stem": "两个相似多边形的一组对应边为3厘米、5厘米。较小多边形周长15厘米，求较大多边形周长。",
+      "options": [],
+      "answer": "25厘米",
+      "analysis": [
+        "相似多边形的周长比等于对应边长之比，较大与较小之比为5∶3。",
+        "较大周长＝15×5÷3＝25（厘米）。"
+      ],
+      "sourceNote": "PDF第12页（印刷第11页）阶段练习1第9题；第13页答案9；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "独立按边长倍数5/3计算，核对原刊25厘米",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/xhedu/201478.pdf#page=12",
+      "addedBatch": "2026-12-09-r4"
+    },
+    {
+      "id": "sourced-r4-ratio-difference",
+      "paperId": "r4-xh-2014-similarity",
+      "number": "阶段练习1 第14题",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": null,
+      "type": "填空题",
+      "topics": [
+        "比例线段",
+        "代数比值"
+      ],
+      "stem": "已知x/y＝3/5，求x/(x−y)。",
+      "options": [],
+      "answer": "−3/2",
+      "analysis": [
+        "由原条件y≠0，设x＝3t、y＝5t，且t≠0。",
+        "x−y＝−2t≠0，故x/(x−y)＝3t/(−2t)＝−3/2。"
+      ],
+      "sourceNote": "PDF第13页（印刷第12页）阶段练习1第14题及右栏答案14；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "设比例参数并核对分母非零，独立求得−3/2，与原刊一致",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/xhedu/201478.pdf#page=13",
+      "addedBatch": "2026-12-09-r4"
+    },
+    {
+      "id": "sourced-r4-midpoint-area",
+      "paperId": "r4-xh-2014-similarity",
+      "number": "阶段练习1 第17题",
+      "stage": "初中",
+      "grade": "九年级",
+      "year": null,
+      "type": "填空题",
+      "topics": [
+        "三角形面积",
+        "中点"
+      ],
+      "stem": "在△ABC中，D、E分别是AB、AC的中点。求△ADE与△ADC的面积比。",
+      "options": [],
+      "answer": "1∶2",
+      "analysis": [
+        "把AE和AC作为两三角形的底边；它们在同一直线上，且两三角形的顶点都是D，因此高相同。",
+        "面积比等于AE∶AC。E是AC中点，故面积比为1∶2。"
+      ],
+      "sourceNote": "PDF第13页（印刷第12页）阶段练习1第17题及右栏答案17；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "同高三角形面积比等于底边比，核对原刊1∶2",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/xhedu/201478.pdf#page=13",
+      "addedBatch": "2026-12-09-r4"
+    },
+    {
+      "id": "sourced-r4-trig-parameter",
+      "paperId": "r4-xn-trig-practice",
+      "number": "练习（1）第2题",
+      "stage": "高中",
+      "grade": "年级未标",
+      "year": null,
+      "type": "解答题",
+      "topics": [
+        "三角函数",
+        "存在性参数"
+      ],
+      "stem": "对哪些实数m，存在实数x使m²＋2m−sin x＝0？",
+      "options": [],
+      "answer": "−1−√2 ≤ m ≤ −1＋√2",
+      "analysis": [
+        "方程有实数x解，当且仅当m²＋2m属于sin x的值域[−1,1]。",
+        "即−1≤(m＋1)²−1≤1，等价于0≤(m＋1)²≤2。",
+        "因此|m＋1|≤√2，得到所求区间；端点对应sin x＝1，可以取到。"
+      ],
+      "sourceNote": "PDF第21页《三角针对性练习（1）》第2题；将“成立”明确为存在x；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "由正弦完整值域求充要条件，配方核对端点与区间",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/app/info/doc/down.php?pAttachId=3357#page=21",
+      "addedBatch": "2026-12-09-r4"
+    },
+    {
+      "id": "sourced-r4-trig-domain",
+      "paperId": "r4-xn-trig-practice",
+      "number": "练习（1）第4（1）题",
+      "stage": "高中",
+      "grade": "年级未标",
+      "year": null,
+      "type": "解答题",
+      "topics": [
+        "三角函数",
+        "函数定义域"
+      ],
+      "stem": "求实函数y＝1/(1＋sin x)的定义域。",
+      "options": [],
+      "answer": "{x∈R｜x≠−π/2＋2kπ，k∈Z}",
+      "analysis": [
+        "分母不能为0，所以sin x≠−1。",
+        "sin x＝−1的全部实数解为x＝−π/2＋2kπ（k∈Z），排除这些点即可。"
+      ],
+      "sourceNote": "PDF第21页《三角针对性练习（1）》第4（1）题；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "逐项核对分母条件，利用正弦等于−1的通解求排除集合",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/app/info/doc/down.php?pAttachId=3357#page=21",
+      "addedBatch": "2026-12-09-r4"
+    },
+    {
+      "id": "sourced-r4-trig-range",
+      "paperId": "r4-xn-trig-practice",
+      "number": "练习（3）第2题",
+      "stage": "高中",
+      "grade": "年级未标",
+      "year": null,
+      "type": "解答题",
+      "topics": [
+        "三角函数",
+        "倍角公式",
+        "值域"
+      ],
+      "stem": "当x∈[−π/2,π/2]时，求y＝(1/2)sin²x＋cos²x＋(√3/4)sin(2x)的值域。",
+      "options": [],
+      "answer": "[1/4,5/4]",
+      "analysis": [
+        "利用半角公式，y＝3/4＋(1/4)cos(2x)＋(√3/4)sin(2x)＝3/4＋(1/2)sin(2x＋π/6)。",
+        "当x在给定区间变化时，2x＋π/6在[−5π/6,7π/6]上变化，区间长度为2π，正弦可取[−1,1]全部值。",
+        "因此y的最小值为1/4，最大值为5/4，两端均能取到。"
+      ],
+      "sourceNote": "PDF第23页《三角针对性练习（3）》第2题；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "倍角恒等变形，核对相位区间覆盖一个完整周期和端点可达",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/app/info/doc/down.php?pAttachId=3357#page=23",
+      "addedBatch": "2026-12-09-r4"
+    },
+    {
+      "id": "sourced-r4-trig-extreme",
+      "paperId": "r4-xn-trig-practice",
+      "number": "练习（3）第6题",
+      "stage": "高中",
+      "grade": "年级未标",
+      "year": null,
+      "type": "解答题",
+      "topics": [
+        "三角函数",
+        "二次函数",
+        "最值"
+      ],
+      "stem": "函数y＝cos²x−sin x＋b＋1（x∈R）的最大值为0。求b及该函数的最小值。",
+      "options": [],
+      "answer": "b＝−9/4；最小值为−9/4",
+      "analysis": [
+        "设t＝sin x，则t∈[−1,1]，y＝−t²−t＋b＋2＝−(t＋1/2)²＋b＋9/4。",
+        "顶点t＝−1/2在区间内，最大值为b＋9/4＝0，所以b＝−9/4。",
+        "开口向下的二次函数在闭区间的最小值取于端点：t＝−1时y＝b＋2，t＝1时y＝b。因此最小值是−9/4。"
+      ],
+      "sourceNote": "PDF第23页《三角针对性练习（3）》第6题；已核对原始题面，解析为本站独立编写。",
+      "verified": true,
+      "origin": "sourced",
+      "verification": {
+        "status": "passed",
+        "method": "配方求区间最大值，再比较两个端点；不以学生手写答案作为依据",
+        "checkedAt": "2026-12-09"
+      },
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/app/info/doc/down.php?pAttachId=3357#page=23",
+      "addedBatch": "2026-12-09-r4"
+    }
+  ],
+  "results": [
+    {
+      "id": "sh-2025-collected-3",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "0f960a9f157cc6922ddfaf2f60055716bf7557f84a0203be240a2bb041ad7f0d"
+    },
+    {
+      "id": "sh-2025-collected-4",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "c6143a184bd1a0adb8d7b0a3863835ec9329faee28cb82dcf227bcb594345c5e"
+    },
+    {
+      "id": "sh-2025-collected-5",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "e294dd88519e1a3dbe0946d30ce689e30d88aa1c7f20383e771e3724d06fa829"
+    },
+    {
+      "id": "sh-2025-collected-6",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "226b1317b0006d2deb66691df2949b5806127ab1b0b137d0c7e1d474c0068745"
+    },
+    {
+      "id": "sh-2024-public-7",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "3843f876421aec6ea58dd064991e4abcdb4959394268222bab0a724a594c9f18"
+    },
+    {
+      "id": "sh-2024-public-8",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "bbd37354a3484ef93c1b90192b37b13a53fc1498858e5c0906ddcd8162efd522"
+    },
+    {
+      "id": "sh-2024-public-11",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "d266eac75549250354a24fd3d7b91f91d9d88be86716ceb14351ebc0756fd120"
+    },
+    {
+      "id": "sh-2024-public-12",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "359be65e49e88be1f6f214e99ef4d448714764ccc6dd239035e39919d1d6628f"
+    },
+    {
+      "id": "sh-2024-recalled-1",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "7d4a246fb7780a62e5b165aede90377cc0aaed328bcfa11d4548c2758c4086ae"
+    },
+    {
+      "id": "sh-2024-recalled-5",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "346c182036ea8a86f95dc7213172164dcf90d0ed1c313ac481ea214862679ba7"
+    },
+    {
+      "id": "sh-2024-recalled-6",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "cd2b5a5dd8da6839ae6da5dc09ac5ff6729fe6421d3253aa7cc66d4344a2ee4b"
+    },
+    {
+      "id": "sh-2024-recalled-7",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "ebb1a754129ec21eb929072e4d647c5f9c1fe3c2befe1878946e3cb419a6a064"
+    },
+    {
+      "id": "sh-2023-public-7",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "f6ef9936b0c4fedeb2a1fd945610c4cc0b69303c6b5c7d4befe42535f5b3c42a"
+    },
+    {
+      "id": "sh-2023-public-8",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "74c396d7cbe4a42fbacb250257b2b0b4dd878adbf4ff97839b80a49d1ff0e0a5"
+    },
+    {
+      "id": "sh-2023-public-11",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "1c6297e600e35c40ba660e5406854b8537b601730c9375245f86e7c0843a38ad"
+    },
+    {
+      "id": "sh-2023-public-12",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "06c53b216803869cb4488f110f638d7213fc8a1118341eaf5dac7aeab8fbf161"
+    },
+    {
+      "id": "sh-2023-public-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "0e13a2957ad2fc5af5aad65966530d07d1381d4701cd80887d314f23991be9d2"
+    },
+    {
+      "id": "sh-2023-public-3",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "ce341ed26999db26ad84082dc4636af8d6df9ecd9fac539793dfd0ba7cf0af78"
+    },
+    {
+      "id": "sh-2023-public-4",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "a3fed85fe3f8d88ab4421fbf1ca4d512b2a8c2c031e94be399bccd8b08eadd4e"
+    },
+    {
+      "id": "sh-2023-public-5",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "0c8085be7630be0b9cd8400ab65e9d5e3cca10d9c9541fc3005a39a8513c3a89"
+    },
+    {
+      "id": "sh-2022-recall-4",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "0709f6f7b75e97b7d8c099bdf6212b262046b954aff607ca030c920050a91686"
+    },
+    {
+      "id": "sh-2022-recall-7",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "97e587e3db8fedfc900bf53b860f08d8be93db82349dee70249e22a440c98a6f"
+    },
+    {
+      "id": "sh-2022-recall-8",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "50fa69296cc21c1aec53d2721fc1d341a3ebe3197f4655965da123e286c290f4"
+    },
+    {
+      "id": "sh-2022-recall-11",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "22ded9ce6e33e78301d86af1664272ac051c05d3288bbb93816c34c8e06cdc97"
+    },
+    {
+      "id": "sh-2022-public-1",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "35a9557af9bfde32af096e2ee27fc842b4a2084946b5b468a09a12e17ac1f3e9"
+    },
+    {
+      "id": "sh-2022-public-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "aacc30e84aeb854a8cb3c0a18846bf1aec79675c912a93358afe888b575ca5aa"
+    },
+    {
+      "id": "sh-2022-public-3",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "a625a28ac7d50de1252236dc71c6542ec72fb77ee2c0d7e5e1666a14bd17b80f"
+    },
+    {
+      "id": "sh-2022-public-5",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "8267a5f477070205f37db58145e22435182ec236c513ab27b905399e82d1c28e"
+    },
+    {
+      "id": "sh-2022-public-7",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "1e1d6546bcb96bd2ef7d8c18a5cd78368b4659dc10db80a925fa7f7a0b63031f"
+    },
+    {
+      "id": "sh-2022-selection-kmath-1",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "b8b3266a64d4aeed1fe8f874c6af7c6bb4358d4dff18a62d2a9e039e3df8261a"
+    },
+    {
+      "id": "sh-2022-selection-kmath-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "fed426461f4f07a652c760ea08a01fa37d7f0081a1eac43cc3b2260f73ada285"
+    },
+    {
+      "id": "sh-2022-selection-kmath-3",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "4c82dcd1104807e4a80ac560c0dd87c5593a59daa16029f32720634bc06fdd88"
+    },
+    {
+      "id": "sh-2017-1",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "5edd27630a64759f6e51feff31d30d88d66939dcf270288cb6f23e4769ca37b5"
+    },
+    {
+      "id": "sh-2017-3",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "de09746d815ae9da248fd5e2539fa2535b7d28bcbe1ff80f81808f1393cf09ae"
+    },
+    {
+      "id": "sh-2017-4",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "7c5e9927b04c8fb4fe7b9d0eee7e8cb88f4c1756d522c126377b87afe46d6ff0"
+    },
+    {
+      "id": "sh-2017-5",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "d7eafe84f7feb4c8ebb8fa2ee32ebd520dfafc2b6e900ae8cbb859edafd52822"
+    },
+    {
+      "id": "sh-2015-9",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "6356c1a518f4fb91c2fa3d41d280c0d7710003809b0a17f9b263b39ddf6f3aa2"
+    },
+    {
+      "id": "sh-2015-10",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "931c29f33f4132ab3f6075e4a8efe91c8d193c8170322adb684a5d61c8196796"
+    },
+    {
+      "id": "sh-2015-11",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "92a08247ce0eab70a9256818574066d52b270da00ce70ccec06a0bb6608ce1dd"
+    },
+    {
+      "id": "cn-2015-junior-g8-a-1",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "a2992ef6fe49f9485eaf303763f9b671fd9faabf2ab77b62c3bf1a741f4e339b"
+    },
+    {
+      "id": "cn-2015-junior-g8-a-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "95cf34a49af9cd482add4b5d398b656e71e0ad7d9aa9321f0bfb201686488feb"
+    },
+    {
+      "id": "cn-2015-junior-g8-a-4",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "47774ba86ba4b90c6a2212cd041c328d87dbcb2306c4baded444f2a38a782225"
+    },
+    {
+      "id": "cn-2015-junior-g8-a-5",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "7880a33d6463157f5bebded372fa225fb78fb4e04886541de63356f75fceb68f"
+    },
+    {
+      "id": "sh-2008-science-1",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "16c457b6378c9c3a2271ca8c5d0157f57c19e348f20e20311a0d0754bb3e2288"
+    },
+    {
+      "id": "sh-2008-science-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "296102e83f4595c02c06f3ffa7f6fcaadbe0873d8e3a9fb3f973743f0faa245a"
+    },
+    {
+      "id": "sh-2008-science-3",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "f52f994df29a02e007d185638d54fc7f51139067713f11044ea4f0299326cf00"
+    },
+    {
+      "id": "ln-2006-g3-3-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "58fa766123da1a99ade848b442debe31982f69f678459252b6fc1843922bcb72"
+    },
+    {
+      "id": "ln-2006-g3-4-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "b89bbf3ea772fc665744119760b0ebc161078bd2f18452f3348041d7cc007bbe"
+    },
+    {
+      "id": "ln-2006-g4-1-6-5",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "3613c0bca74e8f3275fec708ebfbe7258040fd04b53310a2658c6585cb79c4f8"
+    },
+    {
+      "id": "ln-2006-g5-1-2-1",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "9490b0456c8e1be45657e1cebd51faf41b5317c4e165424a0fef9ac736ae7d37"
+    },
+    {
+      "id": "ln-2006-g5-1-3-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "5bd4c3b0394dd6e8e675abd437baf22ebe372e9de8a03ac8e0a7f860bd8c3327"
+    },
+    {
+      "id": "ln-2006-mid-g3-3-1",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "543fa1ceda3c165856bc820f34d93a71161a2d0693ef38283aee739df2d14a14"
+    },
+    {
+      "id": "ln-2006-mid-g3-3-3",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "5697f785844993c83bff591e880c744837a665eb6bd4e80e95d1933345e1b56e"
+    },
+    {
+      "id": "ln-2006-mid-g3-7-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "11c965732f11047bccabdb5395909750ebba02505d15bee2d692b1c0e74e8b29"
+    },
+    {
+      "id": "ln-2006-mid-g3-8-5",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "4fc00fad948fffd57c125f4d42abecd69365487ed046925fa62587f584019b8d"
+    },
+    {
+      "id": "ln-2006-mid-g4-3-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "02d002ccd647b6567058bab18b0bd4127bdb778d240bb2b01fa99a17bb9ee1d5"
+    },
+    {
+      "id": "ln-2006-mid-g4-3-3",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "c50492b9ca5fb3b6f632bebac47e1afa1ac5b2e9ffac2b47e33d74d3f5aa7c33"
+    },
+    {
+      "id": "ln-2006-mid-g4-5-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "4000cf92ca3c697b7ca3205e08fdf33d7164b889567accc560dbb6012bd81fd1"
+    },
+    {
+      "id": "ln-2006-mid-g4-7-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "5d0c350bb753ce862de4f01feae5e9fd1e5606771c2fcc97fdfa8eb758c18432"
+    },
+    {
+      "id": "xh-2023-meeting-intro",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "8ac15c9fb8d431bf8cf734d91bf7409bcbc02249080a791ead7452dea4d0aa7c"
+    },
+    {
+      "id": "xh-2023-meeting-1",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "e41a14aa41817cd136b8a2a5eec4d50a0b053f585cbd63f731e0f16c20c345c3"
+    },
+    {
+      "id": "xh-2023-meeting-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "1b4264b64c8da4e9625b0e65d0b9384909a62e62bbe19ae2c9800e9f7b017b5a"
+    },
+    {
+      "id": "xh-2023-meeting-3",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "81e9e4590fe947ce7a0ff105c4518b04f7f004cb0e9dafdb357a36354d6b12f6"
+    },
+    {
+      "id": "xh-2026-geometry-area",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "c9df0b4613683fcd1829f6897211a09ef00f19eef7026000874ac47d81b42223"
+    },
+    {
+      "id": "xh-2026-geometry-inverse",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "6c50bcb782601fca4233f4f8cb709f58ba0f5676c05a78a2442b4c89edd0828c"
+    },
+    {
+      "id": "xh-2026-geometry-brace",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "fd581dd17a84cbcf1d0ddf4646ce92174ddf63e21d47596b940532cfbc4a4e17"
+    },
+    {
+      "id": "sh-mh-smk-preview-3",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "7f89bbc85116a5b53a5be79adfb87dd51219bd19520fef45967f57ac499574a9"
+    },
+    {
+      "id": "sh-mh-smk-preview-6-1",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "0221caa121dc83dd32d3c6417e46c2450fc8e7b8ae83adbb87845ed03948b916"
+    },
+    {
+      "id": "sh-mh-smk-preview-6-2",
+      "status": "passed",
+      "reviewType": "AI逐题数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐题核对题干条件、定义域、单位、答案及解析推导；来源性质沿用已有核验记录",
+      "contentHash": "5b2afcee5e99dea21a4798a0f2993c762bc0b1932068b41c1d88bf93d95944fe"
+    },
+    {
+      "id": "sourced-r4-money-584",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "按100分＝1元换算，584分÷100＝5.84元",
+      "contentHash": "a058263b75ac492fedb072f4c185e0cb9859684747921bad57d076d38cd9634d",
+      "sourceUrl": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25248",
+      "sourceLocation": "网页“2、用小数表示价格”（1）香蕉标价"
+    },
+    {
+      "id": "sourced-r4-money-308",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "独立换算308分＝3.08元，核对角位补0",
+      "contentHash": "fbece21a54e44ad8f0694bdf7f0c405b8cba81d41065c051addf3d73a227ad60",
+      "sourceUrl": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25248",
+      "sourceLocation": "网页“2、用小数表示价格”（1）橘子标价"
+    },
+    {
+      "id": "sourced-r4-money-065",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "独立换算65分÷100＝0.65元",
+      "contentHash": "7439957389853c6ac6e3e30944ea19659024f893f1862d7597fe5ca93d44bbcd",
+      "sourceUrl": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25248",
+      "sourceLocation": "网页“2、用小数表示价格”（2）橡皮"
+    },
+    {
+      "id": "sourced-r4-money-read",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "按小数逐位读法核对，不把小数部分读成十四",
+      "contentHash": "50ddbc43e05248bc3644546ead2829564f369e1d19c136e72894a7b9620736af",
+      "sourceUrl": "https://lnxx.xhedu.sh.cn/cms/app/info/doc/index.php/25248",
+      "sourceLocation": "网页“1、读出标价，知道含义”（3）首个数"
+    },
+    {
+      "id": "sourced-r4-similar-side",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "独立使用对应边比例求解，并核对原刊答案6",
+      "contentHash": "fe4c78467b46ac051b39b531ee22b8beac560563469315c745587130ac12b88a",
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/xhedu/201478.pdf#page=12",
+      "sourceLocation": "PDF第12页（印刷第11页）阶段练习1第8题；第13页答案8"
+    },
+    {
+      "id": "sourced-r4-similar-perimeter",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "独立按边长倍数5/3计算，核对原刊25厘米",
+      "contentHash": "f77512ff0012b9346f47280bb61fafb90020629b1bed35c46fca783603fa943a",
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/xhedu/201478.pdf#page=12",
+      "sourceLocation": "PDF第12页（印刷第11页）阶段练习1第9题；第13页答案9"
+    },
+    {
+      "id": "sourced-r4-ratio-difference",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "设比例参数并核对分母非零，独立求得−3/2，与原刊一致",
+      "contentHash": "a47b77f1dc4c7c69dd7c7f5bb91a8f6336188b0d5364044bdd25e2f5bafb5884",
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/xhedu/201478.pdf#page=13",
+      "sourceLocation": "PDF第13页（印刷第12页）阶段练习1第14题及右栏答案14"
+    },
+    {
+      "id": "sourced-r4-midpoint-area",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "同高三角形面积比等于底边比，核对原刊1∶2",
+      "contentHash": "46bd9968cd68efce25247d7d6ab485fd3a7a07ca46fdc1d588ade69d880417b5",
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/xhedu/201478.pdf#page=13",
+      "sourceLocation": "PDF第13页（印刷第12页）阶段练习1第17题及右栏答案17"
+    },
+    {
+      "id": "sourced-r4-trig-parameter",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "由正弦完整值域求充要条件，配方核对端点与区间",
+      "contentHash": "6a6898f4be9d1c8cd8719f61dddc3e91f670861b2cac4afae4d9e533cdc8f090",
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/app/info/doc/down.php?pAttachId=3357#page=21",
+      "sourceLocation": "PDF第21页《三角针对性练习（1）》第2题；将“成立”明确为存在x"
+    },
+    {
+      "id": "sourced-r4-trig-domain",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "逐项核对分母条件，利用正弦等于−1的通解求排除集合",
+      "contentHash": "eab87097c951fd728eb2619ab071b4da805794519cee56534de6d0fdf9c72c4d",
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/app/info/doc/down.php?pAttachId=3357#page=21",
+      "sourceLocation": "PDF第21页《三角针对性练习（1）》第4（1）题"
+    },
+    {
+      "id": "sourced-r4-trig-range",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "倍角恒等变形，核对相位区间覆盖一个完整周期和端点可达",
+      "contentHash": "c7d8be1cfafd2b05a05ce079b02e2c313f59ac50d67af3d6fc49c317d7405c8b",
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/app/info/doc/down.php?pAttachId=3357#page=23",
+      "sourceLocation": "PDF第23页《三角针对性练习（3）》第2题"
+    },
+    {
+      "id": "sourced-r4-trig-extreme",
+      "status": "passed",
+      "reviewType": "原始题面目视核对及独立数学复核",
+      "checkedAt": "2026-12-09",
+      "method": "配方求区间最大值，再比较两个端点；不以学生手写答案作为依据",
+      "contentHash": "2e79cb0921f6afce3404e56592a76e0ccb6f86e3f1704031f94c4309c5db71c4",
+      "sourceUrl": "https://tpd.xhedu.sh.cn/cms/app/info/doc/down.php?pAttachId=3357#page=23",
+      "sourceLocation": "PDF第23页《三角针对性练习（3）》第6题"
+    }
+  ]
+}
